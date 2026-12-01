@@ -1,0 +1,84 @@
+{
+ "version": 1,
+ "layout": "square",
+ "grid": {
+  "regionCells": 2048,
+  "cellMetres": 10,
+  "heightUnitMetres": 2,
+  "origin": {
+   "west": 151.10822968334998,
+   "east": 151.32977031665,
+   "north": -33.76439233454519,
+   "south": -33.949607665454806
+  },
+  "spanDegrees": {
+   "lng": 0.22154063330003737,
+   "lat": 0.18521533090961384
+  }
+ },
+ "regions": [
+  {
+   "i": 0,
+   "j": 0,
+   "bbox": {
+    "west": 151.10822968334998,
+    "east": 151.32977031665,
+    "north": -33.76439233454519,
+    "south": -33.949607665454806
+   },
+   "cells": {
+    "x0": 0,
+    "y0": 0,
+    "size": 2048
+   },
+   "osmSource": "overpass",
+   "ofmVersion": "20261115_080022_pt",
+   "osmBase": "2026-11-20T11:43:48Z",
+   "files": {
+    "world/height.png": "408c12d7260c3951611ad1353b88532c29c54c36a0e0329d64b9c7230b04e0d5",
+    "world/material.png": "c9623c8262f466308c372a13164b3988cf7e3a71ae9cfabf4727655ab0693d96",
+    "world/meta.json": "c6fc44b0663f1efddd498e5396536c5da3f09f38596a7fe85e799c646cd7d4ee",
+    "world/places.json": "36e3a7c0f311815711b5f1f611ddedf242a3decf9ac86416c6e54719fd96e8f6",
+    "world/venues.json": "595704fcfba3e8c915be7b91eda5dd2032ab0a08adb697c2e0258052ffab1ce3",
+    "world/roads.bin": "4e318fc0df358528725f35511e9a293c1e55e398b39f05d6841a1945babc8f19",
+    "world/life.json": "e44988e53eae1fa4c6e16948fb8b0c9b797cc03c9991725b3d0591af55e285d0",
+    "world/tiles.bin": "67fb81ea9dc9d07381cdbeff84675bb7282641c9e013a4267cfd3e4b0c69fa9f",
+    "street/index.json": "c90b28ad1797add5c0f7d4d13adac9966a9cdcc53ef6416b65f856088639c3f1"
+   }
+  }
+ ],
+ "tiles": [],
+ "coarse": null,
+ "credits": [
+  {
+   "name": "OpenStreetMap data via OpenFreeMap vector tiles (OpenMapTiles schema), snapshot 2026-11-15",
+   "url": "https://tiles.openfreemap.org/planet",
+   "licence": "ODbL 1.0 (© OpenStreetMap contributors); OpenMapTiles schema © OpenMapTiles (BSD-3 / CC-BY 4.0)",
+   "retrieved": "2026-11-18"
+  },
+  {
+   "name": "AWS Terrain Tiles (Mapzen terrarium elevation)",
+   "url": "https://registry.opendata.aws/terrain-tiles/",
+   "licence": "Open terms of the Terrain Tiles sources; attribution as listed at https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+   "retrieved": "2026-11-18"
+  },
+  {
+   "name": "OpenStreetMap data via the Overpass API (named beaches, islands, parks and venues the tiles leave out)",
+   "url": "https://overpass-api.de/api/interpreter",
+   "licence": "ODbL 1.0 (© OpenStreetMap contributors)",
+   "retrieved": "2026-11-18"
+  },
+  {
+   "name": "Overture Maps Foundation buildings, release 2026-11-18.0",
+   "url": "https://overturemaps.org",
+   "licence": "Buildings: © OpenStreetMap contributors, Overture Maps Foundation. Available under the Open Database License.",
+   "retrieved": "2026-11-19"
+  },
+  {
+   "name": "Global ML Building Footprints (Microsoft), via Overture Maps",
+   "url": "https://github.com/microsoft/GlobalMLBuildingFootprints",
+   "licence": "Global ML Building Footprints. Licensed by Microsoft under the Open Database License.",
+   "retrieved": "2026-11-19"
+  }
+ ]
+}

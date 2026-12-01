@@ -10,10 +10,11 @@ This repository holds only the built game. The events are invented samples at re
 **Test build.** The game now draws the city with its new renderer. Some things are not finished yet; the game lists
 them the first time it opens. To play on the usual renderer, add `?renderer=cpu` to the address.
 
-**New in this build:** fireworks over Darling Harbour; Luna Park's rides turning, with their band organ and screams
-and the Hair Raiser timed to the real ride; the jet's new exhaust, hover glow and heat shimmer; things fade in and out
-together with their shadows; the camera stays out of the jet when you take off from the car; and the Sources panel
-links to the privacy page.
+**New in this build:** weather in the new renderer (fog and sea mist, rain and wet streets, lightning); the Cross City
+Tunnel and the street beneath The Ribbon can be driven; roads have centre lines, refuges and cycleway surfaces; each
+kind of event has its own sign on its beacon and in the list; the Opera House has smooth shells; the jet has canopy
+glass, a stick and a throttle; the camera keeps you in the picture when you walk to the jet or get out of the car
+beside it; and the game starts sooner.
 
 **Tell us how it felt.** Open the ? menu (or the known-issues panel) and tap "Copy report": it copies a short note
 about your session for you to paste into a message. The game sends nothing by itself.
