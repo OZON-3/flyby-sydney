@@ -1,0 +1,1 @@
+.fs-launch{position:absolute;inset:0;z-index:var(--fs-z-loading)}.fs-launch.fs-launch-out{pointer-events:none}.fs-launch.fs-launch-held,.fs-launch.fs-launch-out{background:transparent!important}

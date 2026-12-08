@@ -10,11 +10,12 @@ This repository holds only the built game. The events are invented samples at re
 **Test build.** The game now draws the city with its new renderer. Some things are not finished yet; the game lists
 them the first time it opens. To play on the usual renderer, add `?renderer=cpu` to the address.
 
-**New in this build:** weather in the new renderer (fog and sea mist, rain and wet streets, lightning); the Cross City
-Tunnel and the street beneath The Ribbon can be driven; roads have centre lines, refuges and cycleway surfaces; each
-kind of event has its own sign on its beacon and in the list; the Opera House has smooth shells; the jet has canopy
-glass, a stick and a throttle; the camera keeps you in the picture when you walk to the jet or get out of the car
-beside it; and the game starts sooner.
+**New in this build:** a new Sydney Harbour dawn first screen fading into your flight, plus "What's new" and full
+credits in the help menu; warm sky clouds, sun/moon/twinkling stars and rolling beach surf; modelled Sydney landmarks
+(Sydney Tower, Allianz Stadium, SCG and Luna Park's open-mouth entrance), nine Sydney street tree species, painted road
+markings and soft streetlamp pools at night, City of Sydney seats, and water taxis and motorboats cruising Sydney
+Harbour; your modelled walker, seated pilot and Coralback car; walkable landmark entrances, all fourteen neighbourhood
+soundscapes, ferry horn/outwash/vehicle audio, camera touchdown/kerb feel, and smoother cold landings.
 
 **Tell us how it felt.** Open the ? menu (or the known-issues panel) and tap "Copy report": it copies a short note
 about your session for you to paste into a message. The game sends nothing by itself.

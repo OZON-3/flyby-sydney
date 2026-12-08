@@ -369,6 +369,435 @@
         0.5,
         0.4
       ]
+    },
+    {
+      "id": "sc-bondi",
+      "revision": 1,
+      "sample": true,
+      "where": {
+        "kind": "area",
+        "areaId": "bondi"
+      },
+      "layers": [
+        {
+          "patchId": "surf",
+          "gain01": 0.7
+        },
+        {
+          "patchId": "water-lap",
+          "gain01": 0.35
+        },
+        {
+          "patchId": "crowd-murmur",
+          "gain01": 0.35,
+          "when": {
+            "kind": "weekly",
+            "from": "06:00",
+            "to": "21:00"
+          }
+        },
+        {
+          "patchId": "gull-cry",
+          "gain01": 0.4,
+          "intervalSec": [
+            8,
+            22
+          ],
+          "when": {
+            "kind": "sun",
+            "anchor": "sunrise",
+            "offsetMin": 0,
+            "durationMin": 780
+          }
+        }
+      ],
+      "altitudeFadeMetres": 320
+    },
+    {
+      "id": "sc-coogee",
+      "revision": 1,
+      "sample": true,
+      "where": {
+        "kind": "area",
+        "areaId": "coogee"
+      },
+      "layers": [
+        {
+          "patchId": "surf",
+          "gain01": 0.65
+        },
+        {
+          "patchId": "water-lap",
+          "gain01": 0.3
+        },
+        {
+          "patchId": "crowd-murmur",
+          "gain01": 0.25,
+          "when": {
+            "kind": "weekly",
+            "from": "06:30",
+            "to": "20:30"
+          }
+        },
+        {
+          "patchId": "gull-cry",
+          "gain01": 0.35,
+          "intervalSec": [
+            10,
+            26
+          ],
+          "when": {
+            "kind": "sun",
+            "anchor": "sunrise",
+            "offsetMin": 0,
+            "durationMin": 780
+          }
+        }
+      ],
+      "altitudeFadeMetres": 300
+    },
+    {
+      "id": "sc-cbd-core",
+      "revision": 1,
+      "sample": true,
+      "where": {
+        "kind": "area",
+        "areaId": "cbd-core"
+      },
+      "layers": [
+        {
+          "patchId": "traffic-hum",
+          "gain01": 0.55
+        },
+        {
+          "patchId": "crowd-murmur",
+          "gain01": 0.4,
+          "when": {
+            "kind": "weekly",
+            "from": "07:00",
+            "to": "21:30"
+          }
+        },
+        {
+          "patchId": "evening-buzz",
+          "gain01": 0.25,
+          "when": {
+            "kind": "weekly",
+            "from": "17:00",
+            "to": "00:30"
+          }
+        },
+        {
+          "patchId": "night-hush",
+          "gain01": 0.2,
+          "when": {
+            "kind": "weekly",
+            "from": "00:30",
+            "to": "06:00"
+          }
+        }
+      ],
+      "altitudeFadeMetres": 220
+    },
+    {
+      "id": "sc-barangaroo",
+      "revision": 1,
+      "sample": true,
+      "where": {
+        "kind": "area",
+        "areaId": "barangaroo"
+      },
+      "layers": [
+        {
+          "patchId": "water-lap",
+          "gain01": 0.4
+        },
+        {
+          "patchId": "crowd-murmur",
+          "gain01": 0.4,
+          "when": {
+            "kind": "weekly",
+            "from": "07:30",
+            "to": "23:00"
+          }
+        },
+        {
+          "patchId": "traffic-hum",
+          "gain01": 0.22
+        },
+        {
+          "patchId": "market-clink",
+          "gain01": 0.2,
+          "intervalSec": [
+            5,
+            16
+          ],
+          "when": {
+            "kind": "weekly",
+            "from": "11:30",
+            "to": "22:30"
+          }
+        }
+      ],
+      "altitudeFadeMetres": 240
+    },
+    {
+      "id": "sc-darling-harbour",
+      "revision": 1,
+      "sample": true,
+      "where": {
+        "kind": "area",
+        "areaId": "darling-harbour"
+      },
+      "layers": [
+        {
+          "patchId": "water-lap",
+          "gain01": 0.45
+        },
+        {
+          "patchId": "crowd-murmur",
+          "gain01": 0.48,
+          "when": {
+            "kind": "weekly",
+            "from": "09:00",
+            "to": "23:30"
+          }
+        },
+        {
+          "patchId": "gull-cry",
+          "gain01": 0.3,
+          "intervalSec": [
+            10,
+            25
+          ],
+          "when": {
+            "kind": "sun",
+            "anchor": "sunrise",
+            "offsetMin": 0,
+            "durationMin": 780
+          }
+        },
+        {
+          "patchId": "market-clink",
+          "gain01": 0.25,
+          "intervalSec": [
+            4,
+            14
+          ],
+          "when": {
+            "kind": "weekly",
+            "from": "11:30",
+            "to": "23:00"
+          }
+        }
+      ],
+      "altitudeFadeMetres": 250
+    },
+    {
+      "id": "sc-haymarket",
+      "revision": 1,
+      "sample": true,
+      "where": {
+        "kind": "area",
+        "areaId": "haymarket"
+      },
+      "layers": [
+        {
+          "patchId": "crowd-murmur",
+          "gain01": 0.45,
+          "when": {
+            "kind": "weekly",
+            "from": "08:30",
+            "to": "23:59"
+          }
+        },
+        {
+          "patchId": "traffic-hum",
+          "gain01": 0.4
+        },
+        {
+          "patchId": "market-clink",
+          "gain01": 0.35,
+          "intervalSec": [
+            3,
+            10
+          ],
+          "when": {
+            "kind": "weekly",
+            "from": "11:00",
+            "to": "23:30"
+          }
+        },
+        {
+          "patchId": "evening-buzz",
+          "gain01": 0.35,
+          "when": {
+            "kind": "weekly",
+            "from": "17:30",
+            "to": "01:30"
+          }
+        }
+      ],
+      "altitudeFadeMetres": 180
+    },
+    {
+      "id": "sc-kings-cross",
+      "revision": 1,
+      "sample": true,
+      "where": {
+        "kind": "area",
+        "areaId": "kings-cross"
+      },
+      "layers": [
+        {
+          "patchId": "evening-buzz",
+          "gain01": 0.5,
+          "when": {
+            "kind": "weekly",
+            "from": "18:00",
+            "to": "03:30"
+          }
+        },
+        {
+          "patchId": "pub-spill",
+          "gain01": 0.4,
+          "when": {
+            "kind": "weekly",
+            "from": "19:00",
+            "to": "03:00"
+          }
+        },
+        {
+          "patchId": "traffic-hum",
+          "gain01": 0.35
+        },
+        {
+          "patchId": "night-hush",
+          "gain01": 0.2,
+          "when": {
+            "kind": "weekly",
+            "from": "03:30",
+            "to": "07:00"
+          }
+        }
+      ],
+      "altitudeFadeMetres": 180
+    },
+    {
+      "id": "sc-newtown-king-st",
+      "revision": 1,
+      "sample": true,
+      "where": {
+        "kind": "area",
+        "areaId": "newtown-king-st"
+      },
+      "layers": [
+        {
+          "patchId": "traffic-hum",
+          "gain01": 0.42
+        },
+        {
+          "patchId": "crowd-murmur",
+          "gain01": 0.35,
+          "when": {
+            "kind": "weekly",
+            "from": "09:00",
+            "to": "23:30"
+          }
+        },
+        {
+          "patchId": "pub-spill",
+          "gain01": 0.35,
+          "when": {
+            "kind": "weekly",
+            "from": "18:00",
+            "to": "01:00"
+          }
+        },
+        {
+          "patchId": "evening-buzz",
+          "gain01": 0.3,
+          "when": {
+            "kind": "weekly",
+            "from": "17:00",
+            "to": "00:30"
+          }
+        }
+      ],
+      "altitudeFadeMetres": 180
+    },
+    {
+      "id": "sc-milsons-point",
+      "revision": 1,
+      "sample": true,
+      "where": {
+        "kind": "area",
+        "areaId": "milsons-point"
+      },
+      "layers": [
+        {
+          "patchId": "water-lap",
+          "gain01": 0.45
+        },
+        {
+          "patchId": "traffic-hum",
+          "gain01": 0.28
+        },
+        {
+          "patchId": "crowd-murmur",
+          "gain01": 0.3,
+          "when": {
+            "kind": "weekly",
+            "from": "09:00",
+            "to": "22:30"
+          }
+        },
+        {
+          "patchId": "gull-cry",
+          "gain01": 0.3,
+          "intervalSec": [
+            9,
+            24
+          ],
+          "when": {
+            "kind": "sun",
+            "anchor": "sunrise",
+            "offsetMin": 0,
+            "durationMin": 780
+          }
+        }
+      ],
+      "altitudeFadeMetres": 220
+    },
+    {
+      "id": "sc-inner-west",
+      "revision": 1,
+      "sample": true,
+      "where": {
+        "kind": "area",
+        "areaId": "inner-west"
+      },
+      "layers": [
+        {
+          "patchId": "traffic-hum",
+          "gain01": 0.28
+        },
+        {
+          "patchId": "night-hush",
+          "gain01": 0.25
+        },
+        {
+          "patchId": "dawn-chorus",
+          "gain01": 0.38,
+          "when": {
+            "kind": "sun",
+            "anchor": "civilDawn",
+            "offsetMin": 0,
+            "durationMin": 150
+          }
+        }
+      ],
+      "altitudeFadeMetres": 260
     }
   ]
 }

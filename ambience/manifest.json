@@ -17,9 +17,9 @@
       "feed": "patches",
       "file": "patches.json",
       "schemaVersion": 1,
-      "sha256": "69197f67a9659f6f11ad519b96897f43185585dcbce4f76f507f00d1c1392878",
-      "bytes": 32416,
-      "records": 51
+      "sha256": "2d0b2d3958a7a6a6af9c985c5a18f376cd94539708c9344a178ffc49d4561e92",
+      "bytes": 37216,
+      "records": 61
     },
     {
       "feed": "player-sound",
@@ -41,16 +41,24 @@
       "feed": "soundscapes",
       "file": "soundscapes.json",
       "schemaVersion": 1,
-      "sha256": "49db8be4fc80d796021362dcf7cdb5b78cc82ca78592fe723435756cb757c9c3",
-      "bytes": 6743,
-      "records": 6
+      "sha256": "046843b9a429d07c5312e27571065a2093f4bc3884fa8a7046352a0535ffd9b6",
+      "bytes": 15637,
+      "records": 16
+    },
+    {
+      "feed": "emitters",
+      "file": "emitters.json",
+      "schemaVersion": 1,
+      "sha256": "396b6b738c84bca2b4033a1f5e983b72c66f980acb8aac810706fbca73d66102",
+      "bytes": 1506,
+      "records": 3
     },
     {
       "feed": "pacing",
       "file": "pacing.json",
       "schemaVersion": 1,
-      "sha256": "ad5e54ff5b233916eeb2c9ea093cd1daee082e8a7d01c4120d9be2481bdd7301",
-      "bytes": 720,
+      "sha256": "636bdb6688c1d4900943fe2e5b18a8f6f8ea17b32315bd8a15e164c6de1226c8",
+      "bytes": 744,
       "records": 2
     },
     {

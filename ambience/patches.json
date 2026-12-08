@@ -1630,6 +1630,250 @@
         "rateHz": 7,
         "depth01": 0.7
       }
+    },
+    {
+      "id": "surf",
+      "revision": 1,
+      "sample": true,
+      "bus": "ambience",
+      "layers": [
+        {
+          "src": "noise-brown",
+          "gain01": 0.65,
+          "filter": {
+            "type": "lowpass",
+            "freqHz": 320,
+            "q": 0.7
+          }
+        },
+        {
+          "src": "noise-pink",
+          "gain01": 0.16,
+          "filter": {
+            "type": "bandpass",
+            "freqHz": 1100,
+            "q": 0.6
+          }
+        }
+      ],
+      "amMod": {
+        "rateHz": 0.13,
+        "depth01": 0.55
+      }
+    },
+    {
+      "id": "traffic-hum",
+      "revision": 1,
+      "sample": true,
+      "bus": "ambience",
+      "layers": [
+        {
+          "src": "noise-brown",
+          "gain01": 0.48,
+          "filter": {
+            "type": "lowpass",
+            "freqHz": 180,
+            "q": 0.7
+          }
+        },
+        {
+          "src": "noise-pink",
+          "gain01": 0.14,
+          "filter": {
+            "type": "bandpass",
+            "freqHz": 480,
+            "q": 0.8
+          }
+        }
+      ]
+    },
+    {
+      "id": "pub-spill",
+      "revision": 1,
+      "sample": true,
+      "bus": "ambience",
+      "layers": [
+        {
+          "src": "noise-pink",
+          "gain01": 0.25,
+          "filter": {
+            "type": "bandpass",
+            "freqHz": 550,
+            "q": 1
+          }
+        },
+        {
+          "src": "osc-saw",
+          "freqHz": 82,
+          "gain01": 0.12,
+          "filter": {
+            "type": "lowpass",
+            "freqHz": 140,
+            "q": 0.7
+          }
+        }
+      ]
+    },
+    {
+      "id": "bell-hour",
+      "revision": 1,
+      "sample": true,
+      "bus": "ambience",
+      "layers": [
+        {
+          "src": "osc-sine",
+          "freqHz": 440,
+          "gain01": 0.35
+        },
+        {
+          "src": "osc-sine",
+          "freqHz": 880,
+          "gain01": 0.22,
+          "decaySec": 0.9
+        },
+        {
+          "src": "osc-sine",
+          "freqHz": 1056,
+          "gain01": 0.14,
+          "decaySec": 0.45
+        }
+      ],
+      "envelope": {
+        "attackSec": 0.004,
+        "holdSec": 0.04,
+        "releaseSec": 2
+      }
+    },
+    {
+      "id": "outwash-ground",
+      "revision": 1,
+      "sample": true,
+      "bus": "wind",
+      "layers": [
+        {
+          "src": "noise-pink",
+          "gain01": 0.55,
+          "filter": {
+            "type": "bandpass",
+            "freqHz": 900,
+            "q": 0.7
+          }
+        }
+      ]
+    },
+    {
+      "id": "touchdown-spray",
+      "revision": 1,
+      "sample": true,
+      "bus": "engine",
+      "layers": [
+        {
+          "src": "noise-white",
+          "gain01": 0.55,
+          "filter": {
+            "type": "bandpass",
+            "freqHz": 1800,
+            "q": 0.8
+          },
+          "decaySec": 0.16
+        },
+        {
+          "src": "noise-pink",
+          "gain01": 0.65,
+          "filter": {
+            "type": "bandpass",
+            "freqHz": 750,
+            "q": 0.7
+          }
+        },
+        {
+          "src": "noise-brown",
+          "gain01": 0.5,
+          "filter": {
+            "type": "lowpass",
+            "freqHz": 220,
+            "q": 0.7
+          }
+        }
+      ],
+      "envelope": {
+        "attackSec": 0.008,
+        "holdSec": 0.05,
+        "releaseSec": 0.35
+      },
+      "randomise": {
+        "pitchCents": 100,
+        "gainDb": 2
+      }
+    },
+    {
+      "id": "traffic-car",
+      "revision": 1,
+      "sample": true,
+      "bus": "ambience",
+      "layers": [
+        {
+          "src": "noise-pink",
+          "gain01": 0.45,
+          "filter": {
+            "type": "bandpass",
+            "freqHz": 550,
+            "q": 0.9
+          }
+        }
+      ]
+    },
+    {
+      "id": "traffic-bus",
+      "revision": 1,
+      "sample": true,
+      "bus": "ambience",
+      "layers": [
+        {
+          "src": "osc-saw",
+          "freqHz": 72,
+          "gain01": 0.34,
+          "filter": {
+            "type": "lowpass",
+            "freqHz": 260,
+            "q": 0.8
+          }
+        }
+      ]
+    },
+    {
+      "id": "traffic-ferry",
+      "revision": 1,
+      "sample": true,
+      "bus": "ambience",
+      "layers": [
+        {
+          "src": "noise-pink",
+          "gain01": 0.5,
+          "filter": {
+            "type": "lowpass",
+            "freqHz": 450,
+            "q": 0.7
+          }
+        }
+      ]
+    },
+    {
+      "id": "traffic-plane",
+      "revision": 1,
+      "sample": true,
+      "bus": "ambience",
+      "layers": [
+        {
+          "src": "noise-pink",
+          "gain01": 0.65,
+          "filter": {
+            "type": "bandpass",
+            "freqHz": 420,
+            "q": 0.7
+          }
+        }
+      ]
     }
   ]
 }

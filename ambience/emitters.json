@@ -1,0 +1,73 @@
+{
+  "feed": "emitters",
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-19T21:00:00+11:00",
+  "source": "sample",
+  "sample": true,
+  "bundleRevision": 3,
+  "records": [
+    {
+      "id": "bell-town-hall",
+      "revision": 1,
+      "sample": true,
+      "where": {
+        "kind": "site",
+        "siteId": "town-hall"
+      },
+      "patchId": "bell-hour",
+      "trigger": {
+        "kind": "hourly",
+        "strikeHours": true,
+        "quarterChimes": false,
+        "when": {
+          "kind": "weekly",
+          "from": "07:00",
+          "to": "23:00"
+        }
+      },
+      "audibleMetres": 900
+    },
+    {
+      "id": "bell-gpo",
+      "revision": 1,
+      "sample": true,
+      "where": {
+        "kind": "site",
+        "siteId": "gpo"
+      },
+      "patchId": "bell-hour",
+      "trigger": {
+        "kind": "hourly",
+        "strikeHours": true,
+        "quarterChimes": false,
+        "when": {
+          "kind": "weekly",
+          "from": "07:00",
+          "to": "23:00"
+        }
+      },
+      "audibleMetres": 900
+    },
+    {
+      "id": "bell-central-tower",
+      "revision": 1,
+      "sample": true,
+      "where": {
+        "kind": "site",
+        "siteId": "central-tower"
+      },
+      "patchId": "bell-hour",
+      "trigger": {
+        "kind": "hourly",
+        "strikeHours": true,
+        "quarterChimes": false,
+        "when": {
+          "kind": "weekly",
+          "from": "07:00",
+          "to": "23:00"
+        }
+      },
+      "audibleMetres": 900
+    }
+  ]
+}

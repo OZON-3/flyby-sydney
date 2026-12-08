@@ -15,6 +15,7 @@
       "priorityByCue": {
         "ferry-horn": 8,
         "bell": 6,
+        "bell-hour": 6,
         "crowd-cheer": 7,
         "gull-cry": 2
       }
