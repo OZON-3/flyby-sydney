@@ -1,0 +1,461 @@
+{
+ "version": 1,
+ "layout": "regions",
+ "grid": {
+  "regionCells": 2048,
+  "cellMetres": 10,
+  "heightUnitMetres": 2,
+  "origin": {
+   "west": 151.10822968334998,
+   "east": 151.32977031665,
+   "north": -33.76439233454519,
+   "south": -33.949607665454806
+  },
+  "spanDegrees": {
+   "lng": 0.22154063330003737,
+   "lat": 0.18521533090961384
+  }
+ },
+ "regions": [
+  {
+   "i": 0,
+   "j": 0,
+   "bbox": {
+    "west": 151.10822968334998,
+    "east": 151.32977031665,
+    "north": -33.76439233454519,
+    "south": -33.949607665454806
+   },
+   "cells": {
+    "x0": 0,
+    "y0": 0,
+    "size": 2048
+   },
+   "osmSource": "overpass",
+   "ofmVersion": "20261115_080022_pt",
+   "osmBase": "2026-11-20T11:43:48Z",
+   "files": {
+    "world/height.png": "408c12d7260c3951611ad1353b88532c29c54c36a0e0329d64b9c7230b04e0d5",
+    "world/material.png": "c9623c8262f466308c372a13164b3988cf7e3a71ae9cfabf4727655ab0693d96",
+    "world/meta.json": "c6fc44b0663f1efddd498e5396536c5da3f09f38596a7fe85e799c646cd7d4ee",
+    "world/places.json": "36e3a7c0f311815711b5f1f611ddedf242a3decf9ac86416c6e54719fd96e8f6",
+    "world/venues.json": "595704fcfba3e8c915be7b91eda5dd2032ab0a08adb697c2e0258052ffab1ce3",
+    "world/roads.bin": "4e318fc0df358528725f35511e9a293c1e55e398b39f05d6841a1945babc8f19",
+    "world/life.json": "e44988e53eae1fa4c6e16948fb8b0c9b797cc03c9991725b3d0591af55e285d0",
+    "world/tiles.bin": "67fb81ea9dc9d07381cdbeff84675bb7282641c9e013a4267cfd3e4b0c69fa9f",
+    "street/index.json": "f4408ed845cd1d2ccd413aaa65e630e89f58a2d0a425bf001789616a6dc63bb3"
+   }
+  },
+  {
+   "i": -1,
+   "j": 0,
+   "bbox": {
+    "west": 150.88668905004994,
+    "east": 151.10822968334998,
+    "north": -33.76439233454519,
+    "south": -33.949607665454806
+   },
+   "cells": {
+    "x0": -2048,
+    "y0": 0,
+    "size": 2048
+   },
+   "osmSource": "geofabrik",
+   "ofmVersion": "20261122_124456_pt",
+   "osmBase": "2026-12-12T21:21:21Z",
+   "files": {
+    "world/-1_0/height.png": "96deac74501be1080725e6b073d1211dfeb2f08b4798766b4910cf01d5883559",
+    "world/-1_0/material.png": "bbb134b56195c600ac56ed7fce680a99cc32f5bf525a5abdc5e4f5060f16df73",
+    "world/-1_0/meta.json": "1c229803cbe9f515a66e09e475dbb2c758377c7d25f08e6caa4a6102bc7e63ad",
+    "world/-1_0/places.json": "a658e4f26720115bca1bd97461dcd71331b633cc079c007cfbf523bb359b6569",
+    "world/-1_0/venues.json": "7e27133eadaa4b77726bbd57aab1e86563fbf058c58fe240c1620a1d487774cd",
+    "world/-1_0/roads.bin": "43ff3ac1d8f0ddabcf3d176c4e64d9369715e8277ecf3a7f702d14b22bab9117",
+    "world/-1_0/life.json": "0f56c98841c013e7482a81f307b5fb9df5e40ee93c6fec136dc0ffcb8fc32859",
+    "world/-1_0/tiles.bin": "f694cb2dcb983854d1883d8182309fc0cc5fc252571727bc6780ca1de75dd34d",
+    "world/-1_0/coarse.bin": "52601b8e52077bc040ad39025835591473b4153834440d04f99f82fd4119ad96",
+    "world/-1_0/mid.bin": "7e8f70d1f8556d2d309cd4fb1a2dc431baa015611e395d2fcee0fcd0e49d1b57",
+    "world/-1_0/mid-fine.bin": "9840494f74cf8f5994e1948e94fdd673e10e394f9fd27509e458c3cb5d8edca6",
+    "street/-1_0/index.json": "433eae750b59b017f086714735eea7affc38e149927c15010e0b0b0e0006f325"
+   }
+  },
+  {
+   "i": -1,
+   "j": -1,
+   "bbox": {
+    "west": 150.88668905004994,
+    "east": 151.10822968334998,
+    "north": -33.57917700363558,
+    "south": -33.76439233454519
+   },
+   "cells": {
+    "x0": -2048,
+    "y0": -2048,
+    "size": 2048
+   },
+   "osmSource": "geofabrik",
+   "ofmVersion": "20261122_124456_pt",
+   "osmBase": "2026-12-12T21:21:21Z",
+   "files": {
+    "world/-1_-1/height.png": "c00c64ca05afab68a471dbc6b84dbae42b0f7724c0916127bfeed630e9429b5f",
+    "world/-1_-1/material.png": "434bddaa1d24e79fb530de7a270c1446114d90895c1916e6f66ffcce6bd85924",
+    "world/-1_-1/meta.json": "da030c3cdb6b478692ef2188a1f70c804fc90db999726c492de0aca51bf45761",
+    "world/-1_-1/places.json": "00a01d229c10d20b27995da880503a6fb349489977fbf93c23273b1acc4916e7",
+    "world/-1_-1/venues.json": "9d81e5c1223efded5dcc6800d7de169b813a6a101e53a7dc51a9371ce138b368",
+    "world/-1_-1/roads.bin": "59838f1644fdbe75de8de19e584e966d277285aaf497e6c6d6053ecd763b5e19",
+    "world/-1_-1/life.json": "d1eb07f8a04ff24f9ba3f6b633e8b8058f78822a28fba58412070287c9da65ae",
+    "world/-1_-1/tiles.bin": "f13c010568680e712b773523f0354afc4d2810ecdcbabc73c9d0ff35bab9d927",
+    "world/-1_-1/coarse.bin": "33c24e75e3358469e929820991c0b248ad76dfc8df1328e19427df9a7406cb84",
+    "world/-1_-1/mid.bin": "772b71217f9649c33f2f64e5af181bf27d3265179e2b0d5bb90fb66a3e2e5735",
+    "world/-1_-1/mid-fine.bin": "c2efb7ab3fdb2c8efc08d57810103da5d9b76f7b29061e5df8ef471891784958",
+    "street/-1_-1/index.json": "3d3ab237e7a22195957588fd4d9bfa7a69bd81e5945beb8c35f4809e12ed8f8c"
+   }
+  },
+  {
+   "i": 0,
+   "j": -1,
+   "bbox": {
+    "west": 151.10822968334998,
+    "east": 151.32977031665,
+    "north": -33.57917700363558,
+    "south": -33.76439233454519
+   },
+   "cells": {
+    "x0": 0,
+    "y0": -2048,
+    "size": 2048
+   },
+   "osmSource": "geofabrik",
+   "ofmVersion": "20261122_124456_pt",
+   "osmBase": "2026-12-12T21:21:21Z",
+   "files": {
+    "world/0_-1/height.png": "fa408f5dafa3303fb11e50d3afc4b461e71fe90ad3692c3ff76cc2aaced6e54c",
+    "world/0_-1/material.png": "2cac074e4b16d2483598303214ce45ca16014848886b7a21feba8f2e3c5b0f0a",
+    "world/0_-1/meta.json": "45b0f319bd1c4992d514bff88938f3a69dde0a9e9999100e278db906f8007c1c",
+    "world/0_-1/places.json": "7b0b526b4a6b88e6da79a1ca7f74c36f06272445be0f4e9baeb74135c0282bf7",
+    "world/0_-1/venues.json": "4d680f1a4a598c1bb6fc78739ea4480a83b2f393084248871b0bad8410f0264b",
+    "world/0_-1/roads.bin": "9aa4c97b879bfe1b9b97a4ed7c018a9c768f2630bf2776b3cd262d5c7650097b",
+    "world/0_-1/life.json": "47761d00ae613842ba6fbe8e9a6c98279397c463365641b4659912fb2aa32883",
+    "world/0_-1/tiles.bin": "3198930b0696630bb6c488ae865df041ed64b3ccba8cd86706d0f39b8cd349e4",
+    "world/0_-1/coarse.bin": "a3ec32ea300c84f9633c26c99dfacd2daa8cb401719592e7d3ba1d88b86d5b5f",
+    "world/0_-1/mid.bin": "b45e673b7020fb9d8aab743e52e7c62ea81234dcf3681c8095cedc17a6118039",
+    "world/0_-1/mid-fine.bin": "ab5bfc5868b02cf706b49d802e2fc362615877c220318020d69ca69159e972ed",
+    "street/0_-1/index.json": "fd10965ec381d37e8eb6638b55758a8da03863da6bbb932ae1be066924308274"
+   }
+  },
+  {
+   "i": 1,
+   "j": -1,
+   "bbox": {
+    "west": 151.32977031665,
+    "east": 151.55131094995005,
+    "north": -33.57917700363558,
+    "south": -33.76439233454519
+   },
+   "cells": {
+    "x0": 2048,
+    "y0": -2048,
+    "size": 2048
+   },
+   "osmSource": "geofabrik",
+   "ofmVersion": "20261122_124456_pt",
+   "osmBase": "2026-12-12T21:21:21Z",
+   "files": {
+    "world/1_-1/height.png": "523dbfca4b6f5e6b6671d42ff30d6703892c7ef8cad47af2c98fa3c750dca36f",
+    "world/1_-1/material.png": "b15ced0950990a2d77d8fa0605ccc1b3e16a24227ff7e134d75bf9c45c695681",
+    "world/1_-1/meta.json": "e4779f972f3728b6df044a88eb98c498f60a9a28bc155b11d27c43b51eac835c",
+    "world/1_-1/places.json": "bf02aca2dfdcf0641422c6d9708ac5b2456a551f21fdb07c7470d46e891dc165",
+    "world/1_-1/venues.json": "9fd14b5def5539360cdef3d9c1ee17083395fa24427e8cd96b6578e0f57e30af",
+    "world/1_-1/roads.bin": "0fbca7d11d6355f03c90fb584f7a4fd4f741a0ad57133436361c854893f81bca",
+    "world/1_-1/life.json": "1d97c91d96b8423341c80afedb8b188e91badfe322a18576b7b7f12f0d29d0e2",
+    "world/1_-1/tiles.bin": "38306258fa5376a7e48cfa420c53a7e354137cfdae1480db53d52f8cc0d6b15e",
+    "world/1_-1/coarse.bin": "d98f48b2ac1f49b8107396ed5bd5b3ba59f7f7e3e91d3e9c9864e0c252c38edf",
+    "world/1_-1/mid.bin": "4d30614dbe167058cced6effb5fbaa4a19fea5fca2460cf1bdb0d90b2fb06208",
+    "world/1_-1/mid-fine.bin": "43c207123b453565e93fc7ba3fe265cb5ead4d5140875cb68bc3afb1bf52b0d8",
+    "street/1_-1/index.json": "ade84b7f2cd20c0962658f0e7df05ac4cee89355330ca9b65cc85670007bc631"
+   }
+  },
+  {
+   "i": -1,
+   "j": 1,
+   "bbox": {
+    "west": 150.88668905004994,
+    "east": 151.10822968334998,
+    "north": -33.949607665454806,
+    "south": -34.13482299636442
+   },
+   "cells": {
+    "x0": -2048,
+    "y0": 2048,
+    "size": 2048
+   },
+   "osmSource": "geofabrik",
+   "ofmVersion": "20261122_124456_pt",
+   "osmBase": "2026-12-12T21:21:21Z",
+   "files": {
+    "world/-1_1/height.png": "b9272d0b743934267074621a48c431d9ba8baa265dd4d5ce04cc4a85d44963b7",
+    "world/-1_1/material.png": "963820e419c46a01e5398207f751f1d7314260cff1ab89080073f549752162b0",
+    "world/-1_1/meta.json": "07991c9ff2e1188978ed5218feb170f127dfc3194efa06a04d013100ee06bad4",
+    "world/-1_1/places.json": "c99ad9e56e3c36fa6b24489f699b2dd5b9b2f05abe983ffbb3619e64a4988c22",
+    "world/-1_1/venues.json": "64251b0ff79ba13956eca27311b47d22baa3fac2fd81b2a61344884a350c1892",
+    "world/-1_1/roads.bin": "76f8a9fad0b33bfd5a81e2375e0b3e9510a3bb42b6d8fd8e02587cc3cda4d75c",
+    "world/-1_1/life.json": "6f6e8b23c87a9ca65d09ba2e64d3ff6a54a8f7d666b03d69a8d3355e4c4e6cde",
+    "world/-1_1/tiles.bin": "31139b48100e1c39a279420b3258c33f83e5d299085845f3c977c6602d6567df",
+    "world/-1_1/coarse.bin": "150225b6d462d60963c7cabf73ade5d0a9631bda86cb1f46b641775712dfe53f",
+    "world/-1_1/mid.bin": "7c47a5391de13409dce3c177add910a5d5601ac2a47690c65e51f82fd8c9fa2c",
+    "world/-1_1/mid-fine.bin": "0c2e2b0baf811697d2f630960b6faf3dfbabe77f41cfaaa092b07bd97269073e",
+    "street/-1_1/index.json": "220920f90067f4b4c0a3d3ee7afb3ab8aa58fb7a5bd1e941d672c5477ac84cc2"
+   }
+  },
+  {
+   "i": 0,
+   "j": 1,
+   "bbox": {
+    "west": 151.10822968334998,
+    "east": 151.32977031665,
+    "north": -33.949607665454806,
+    "south": -34.13482299636442
+   },
+   "cells": {
+    "x0": 0,
+    "y0": 2048,
+    "size": 2048
+   },
+   "osmSource": "geofabrik",
+   "ofmVersion": "20261122_124456_pt",
+   "osmBase": "2026-12-12T21:21:21Z",
+   "files": {
+    "world/0_1/height.png": "df01171ae4c63d8d0df8fda0ccd58360208d4c4259523426a7d6d1ffb1e3a70f",
+    "world/0_1/material.png": "2e5555a2574f3883d679d1707ca5169d3b7989899b35221af3a9be3253c91786",
+    "world/0_1/meta.json": "7e748e9d62b7326e42f55c7f896fd042572c6f287a51ccae52f9717829a84674",
+    "world/0_1/places.json": "f62811b320e8cec85461a5d6ed81cd697927758b72b2c4c6b8b7e9db004c873e",
+    "world/0_1/venues.json": "efdbea22e7f1a6c90e3385e074b14509507d4710d0cb743ccdd774b6f0ab690e",
+    "world/0_1/roads.bin": "84076db01af5280f356e22e797a975ac3f9cc0faf91212770068124184debcc3",
+    "world/0_1/life.json": "240f4f6e5d27ac8214ea8b4a0dd4177c6d53814af3e7fe7f0db63033e83111ec",
+    "world/0_1/tiles.bin": "2021b43e56dfc699316f7e8ff04d7c8aaa43e0d84d0f88c1b529f41208edf7bc",
+    "world/0_1/coarse.bin": "ee217fb30896b60806627b8ae82eea76975ebd5c0203dc76b5c4be2907b5965e",
+    "world/0_1/mid.bin": "b9eb7544d755c14bd920d9bc6f18092c34563109e64b442a816fd7f722e4f3ad",
+    "world/0_1/mid-fine.bin": "d8013c99d67b101dad9687619fd50208a2eb371e82a71dd9825184eff325d528",
+    "street/0_1/index.json": "e20a3e18e01f522abcdb493db7001ef7d7747c1ad9fd9dc804de5b61beed2f9a"
+   }
+  },
+  {
+   "i": -2,
+   "j": -1,
+   "bbox": {
+    "west": 150.6651484167499,
+    "east": 150.88668905004994,
+    "north": -33.57917700363558,
+    "south": -33.76439233454519
+   },
+   "cells": {
+    "x0": -4096,
+    "y0": -2048,
+    "size": 2048
+   },
+   "osmSource": "geofabrik",
+   "ofmVersion": "20261122_124456_pt",
+   "osmBase": "2026-12-12T21:21:21Z",
+   "files": {
+    "world/-2_-1/height.png": "3f6d026e9edeb3486b27e5cf6fb3aed89cb974b8b92bdeb66e6b2dbbccdaa940",
+    "world/-2_-1/material.png": "2870b0647d659127928e3178b459cc0429744f052fedc509aa2f2e3ef45af380",
+    "world/-2_-1/meta.json": "3a9706acd9f4d062967af76cb0d3875f6b57be5e7df305f2596f1936c492bf7d",
+    "world/-2_-1/places.json": "b866ed8307425cbc26dbfe16536312526c326524b7583022bfa9494db242aba4",
+    "world/-2_-1/venues.json": "0b3aeb67d580d975a8ff3fe435f5d7213aac9bbc8f18539d284acefb2ca81c85",
+    "world/-2_-1/roads.bin": "369f2929cfe77fb4da8317c8dcb4a6a522ab11662e39dbb2e4b01bf85a4aa5fe",
+    "world/-2_-1/life.json": "1803e0d1c77997fcd45dd04f402f71b97ae7881893beb056f0d5f2b9a4bf2ea2",
+    "world/-2_-1/tiles.bin": "d894aa8a1ff68d1085e67896bf76638fdad38c4b355934b4fd9854d2b9848273",
+    "world/-2_-1/coarse.bin": "45aeeb1f80e8fd987446065316cd0cce0be89292d78a991a4f527bdab5ca3aab",
+    "world/-2_-1/mid.bin": "1af87e36816953ddcea75d827b0fc9af9d3c27ab7c794ec397c3e89296269a5d",
+    "world/-2_-1/mid-fine.bin": "b51aabcd101bf2c90104a5ac1db1b42b904f7382aaed2d029b715a96ded4d075",
+    "street/-2_-1/index.json": "85aee4478ed2bd6c6982ca87191f980a52e51dc4005011b44b12abc958dc560c"
+   }
+  },
+  {
+   "i": -2,
+   "j": 0,
+   "bbox": {
+    "west": 150.6651484167499,
+    "east": 150.88668905004994,
+    "north": -33.76439233454519,
+    "south": -33.949607665454806
+   },
+   "cells": {
+    "x0": -4096,
+    "y0": 0,
+    "size": 2048
+   },
+   "osmSource": "geofabrik",
+   "ofmVersion": "20261122_124456_pt",
+   "osmBase": "2026-12-12T21:21:21Z",
+   "files": {
+    "world/-2_0/height.png": "7693b5366340969a5aa9a0c9d887086d840de8186f6be60a5b94332888293334",
+    "world/-2_0/material.png": "abb853e720ace85522061368301109ad967d34f54f53af570e6f7159e0e771b4",
+    "world/-2_0/meta.json": "0d4a57fa8ed4cc166bbc09325568928a775c4e5ab8897e6eaa2908f04558b65a",
+    "world/-2_0/places.json": "e0fe85f8571e5418c63fcbf2ee8df62aa4559d0a7d614b6f573f0b3ba717fbcf",
+    "world/-2_0/venues.json": "1393abf8d52b955833139a8c0f6544af5ca44c43c7186e72f76addb6742396d2",
+    "world/-2_0/roads.bin": "20e9b3b9c5dfa85be1338356a9b6ae7f6e3af0a5be06d1c912d34170b4b483d0",
+    "world/-2_0/life.json": "179bdebe680fff4c44fd4f890205933b077cb07e51306fe682f922506bd1732c",
+    "world/-2_0/tiles.bin": "39262ae25d0a3f2eee89eca6352b94dffa4ca832ae7ba60978e040fc25f8e37f",
+    "world/-2_0/coarse.bin": "e773e7b2485c5ead3d5408d420013df5b1ae0e0075a52cb5d3821052bb829ce2",
+    "world/-2_0/mid.bin": "9286ca330d57b1e8836418bc28939fbdbc7d7e383cb171121d043727401b7121",
+    "world/-2_0/mid-fine.bin": "5e3f6e9b3973dbe4246485cb2d87b25cfd1dba7e55395f9d9a1a5371be9a67d2",
+    "street/-2_0/index.json": "fb3dd3df645969cb7a573055c558975a2112cd878de9799fca71355803dccfbf"
+   }
+  },
+  {
+   "i": -2,
+   "j": 1,
+   "bbox": {
+    "west": 150.6651484167499,
+    "east": 150.88668905004994,
+    "north": -33.949607665454806,
+    "south": -34.13482299636442
+   },
+   "cells": {
+    "x0": -4096,
+    "y0": 2048,
+    "size": 2048
+   },
+   "osmSource": "geofabrik",
+   "ofmVersion": "20261122_124456_pt",
+   "osmBase": "2026-12-12T21:21:21Z",
+   "files": {
+    "world/-2_1/height.png": "d1afdf73ae6843d27d194e556506939d09f149b948be93fc8bf783d49f116158",
+    "world/-2_1/material.png": "7443d65124bd8cfe5e31247f7560261e2df21595fb46ad1ddde4692e6a9db902",
+    "world/-2_1/meta.json": "cccd495b2fa2651b94db3a1b72c3436a8938a057cbca4e88939d7c20f49f94fd",
+    "world/-2_1/places.json": "397cc7c356041e5925c92adbe5b543bd474a703911668e7cf80fd62d61c4053e",
+    "world/-2_1/venues.json": "735c7664a0a3f8145431db39cc96dc418161704154ddee3f8c3edca1ee98aa84",
+    "world/-2_1/roads.bin": "28a3be48323db61620b9989fbffad090fd928240c1f56d16612928eb3b5325e9",
+    "world/-2_1/life.json": "5f9ede71faa4f3aefa7cf1bab68e9b589c83ab7e247bdd670d6bd2a293700f5d",
+    "world/-2_1/tiles.bin": "94c90fbcfd7849803820502767ff66f86eb36c90f5e65f6cbd6b89ba9d4dcaa8",
+    "world/-2_1/coarse.bin": "77cbc5a4bafd84e6457d1f3c08f259325466023be66017e675a14cb44885cbaf",
+    "world/-2_1/mid.bin": "c3f0e33d82b524057e05bfa55f6237a95cc61637ccc72f09b414a79bd4e36fec",
+    "world/-2_1/mid-fine.bin": "83f47b380e5265cd6d3401a7cb513dfed10fcb30cbecf65dc919548cb6c57b47",
+    "street/-2_1/index.json": "446bb175ad104bc16c2a8df1ba17fdc13fe4d87810182f2bccd09b4fca292b5c"
+   }
+  }
+ ],
+ "tiles": [
+  {
+   "i": 0,
+   "j": -2,
+   "tx": 6,
+   "ty": 7
+  },
+  {
+   "i": 0,
+   "j": -2,
+   "tx": 7,
+   "ty": 7
+  },
+  {
+   "i": -3,
+   "j": 0,
+   "tx": 7,
+   "ty": 0
+  },
+  {
+   "i": -3,
+   "j": 0,
+   "tx": 7,
+   "ty": 1
+  },
+  {
+   "i": -3,
+   "j": 0,
+   "tx": 7,
+   "ty": 2
+  },
+  {
+   "i": -3,
+   "j": 0,
+   "tx": 7,
+   "ty": 3
+  },
+  {
+   "i": -3,
+   "j": 0,
+   "tx": 7,
+   "ty": 4
+  },
+  {
+   "i": -3,
+   "j": 0,
+   "tx": 7,
+   "ty": 5
+  },
+  {
+   "i": -3,
+   "j": 0,
+   "tx": 7,
+   "ty": 6
+  },
+  {
+   "i": -3,
+   "j": 0,
+   "tx": 7,
+   "ty": 7
+  }
+ ],
+ "coarse": {
+  "levelsMetres": [
+   80,
+   160,
+   320
+  ],
+  "files": {
+   "world/coarse/0_0.coarse.bin": "d9d8ea569bbcebebac501c8ac9fb29aa3cbc0e4869160e8fd5e8d6bb8b294c39",
+   "world/coarse/0_0.mid.bin": "2d743bfae8107d0261e6fb26f14ea0a0b632522a2bbaa05c2fd2801035776456",
+   "world/coarse/0_0.mid-fine.bin": "be3c228835fbe1f224bb0af8c1e056ccadc0f2586adc09faa2de45726ec38665",
+   "world/coarse/-1_0.coarse.bin": "52601b8e52077bc040ad39025835591473b4153834440d04f99f82fd4119ad96",
+   "world/coarse/-1_-1.coarse.bin": "33c24e75e3358469e929820991c0b248ad76dfc8df1328e19427df9a7406cb84",
+   "world/coarse/0_-1.coarse.bin": "a3ec32ea300c84f9633c26c99dfacd2daa8cb401719592e7d3ba1d88b86d5b5f",
+   "world/coarse/1_-1.coarse.bin": "d98f48b2ac1f49b8107396ed5bd5b3ba59f7f7e3e91d3e9c9864e0c252c38edf",
+   "world/coarse/-1_1.coarse.bin": "150225b6d462d60963c7cabf73ade5d0a9631bda86cb1f46b641775712dfe53f",
+   "world/coarse/0_1.coarse.bin": "ee217fb30896b60806627b8ae82eea76975ebd5c0203dc76b5c4be2907b5965e",
+   "world/coarse/-2_-1.coarse.bin": "45aeeb1f80e8fd987446065316cd0cce0be89292d78a991a4f527bdab5ca3aab",
+   "world/coarse/-2_0.coarse.bin": "e773e7b2485c5ead3d5408d420013df5b1ae0e0075a52cb5d3821052bb829ce2",
+   "world/coarse/-2_1.coarse.bin": "77cbc5a4bafd84e6457d1f3c08f259325466023be66017e675a14cb44885cbaf",
+   "world/coarse/0_-2.coarse.bin": "270c9098036329d8636e5cabf646bb9ad21fcbd1fe1ffc395d5fd5d071c57252",
+   "world/coarse/-3_0.coarse.bin": "ea6fd6df099cfde674e0d443e3c7e5febcad56aa29a5c408facbe82aaa3c1e57"
+  }
+ },
+ "credits": [
+  {
+   "name": "OpenStreetMap data via OpenFreeMap vector tiles (OpenMapTiles schema), snapshot 2026-11-15",
+   "url": "https://tiles.openfreemap.org/planet",
+   "licence": "ODbL 1.0 (© OpenStreetMap contributors); OpenMapTiles schema © OpenMapTiles (BSD-3 / CC-BY 4.0)",
+   "retrieved": "2026-11-18"
+  },
+  {
+   "name": "AWS Terrain Tiles (Mapzen terrarium elevation)",
+   "url": "https://registry.opendata.aws/terrain-tiles/",
+   "licence": "Open terms of the Terrain Tiles sources; attribution as listed at https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+   "retrieved": "2026-11-18"
+  },
+  {
+   "name": "OpenStreetMap data via the Overpass API (named beaches, islands, parks and venues the tiles leave out)",
+   "url": "https://overpass-api.de/api/interpreter",
+   "licence": "ODbL 1.0 (© OpenStreetMap contributors)",
+   "retrieved": "2026-11-18"
+  },
+  {
+   "name": "Overture Maps Foundation buildings, release 2026-11-18.0",
+   "url": "https://overturemaps.org",
+   "licence": "Buildings: © OpenStreetMap contributors, Overture Maps Foundation. Available under the Open Database License.",
+   "retrieved": "2026-11-19"
+  },
+  {
+   "name": "Global ML Building Footprints (Microsoft), via Overture Maps",
+   "url": "https://github.com/microsoft/GlobalMLBuildingFootprints",
+   "licence": "Global ML Building Footprints. Licensed by Microsoft under the Open Database License.",
+   "retrieved": "2026-11-19"
+  },
+  {
+   "name": "OpenStreetMap data via OpenFreeMap vector tiles (OpenMapTiles schema), snapshot 2026-11-22",
+   "url": "https://tiles.openfreemap.org/planet",
+   "licence": "ODbL 1.0 (© OpenStreetMap contributors); OpenMapTiles schema © OpenMapTiles (BSD-3 / CC-BY 4.0)",
+   "retrieved": "2026-12-13"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "size": 2048,
+  "cellMetres": 10,
+  "heightUnitMetres": 2,
+  "centre": {
+    "lat": -33.671784669090385,
+    "lng": 150.77591873339992
+  },
+  "bbox": {
+    "west": 150.6651484167499,
+    "south": -33.76439233454519,
+    "east": 150.88668905004994,
+    "north": -33.57917700363558
+  },
+  "attribution": "© OpenStreetMap contributors · OpenMapTiles · OpenFreeMap · Overpass API · Overture Maps Foundation · Elevation: AWS Terrain Tiles (Mapzen)",
+  "sources": [
+    {
+      "name": "OpenStreetMap data via OpenFreeMap vector tiles (OpenMapTiles schema), snapshot 2026-11-22",
+      "url": "https://tiles.openfreemap.org/planet",
+      "licence": "ODbL 1.0 (© OpenStreetMap contributors); OpenMapTiles schema © OpenMapTiles (BSD-3 / CC-BY 4.0)",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "name": "AWS Terrain Tiles (Mapzen terrarium elevation)",
+      "url": "https://registry.opendata.aws/terrain-tiles/",
+      "licence": "Open terms of the Terrain Tiles sources; attribution as listed at https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "name": "OpenStreetMap data via the Overpass API (named beaches, islands, parks and venues the tiles leave out)",
+      "url": "https://overpass-api.de/api/interpreter",
+      "licence": "ODbL 1.0 (© OpenStreetMap contributors)",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "name": "Overture Maps Foundation buildings, release 2026-11-18.0",
+      "url": "https://overturemaps.org",
+      "licence": "Buildings: © OpenStreetMap contributors, Overture Maps Foundation. Available under the Open Database License.",
+      "retrieved": "2026-11-19"
+    },
+    {
+      "name": "Global ML Building Footprints (Microsoft), via Overture Maps",
+      "url": "https://github.com/microsoft/GlobalMLBuildingFootprints",
+      "licence": "Global ML Building Footprints. Licensed by Microsoft under the Open Database License.",
+      "retrieved": "2026-11-19"
+    }
+  ],
+  "bakedAt": "2026-12-13T02:55:01.568Z"
+}

@@ -1,0 +1,44 @@
+{
+ "levelsMetres": [
+  80,
+  160,
+  320
+ ],
+ "midLevelsMetres": [
+  40
+ ],
+ "midFineMetres": 20,
+ "regions": [
+  "0_0",
+  "-1_0",
+  "-1_-1",
+  "0_-1",
+  "1_-1",
+  "-1_1",
+  "0_1",
+  "-2_-1",
+  "-2_0",
+  "-2_1",
+  "0_-2",
+  "-3_0"
+ ],
+ "totalCoarseBytes": 6385119,
+ "totalMidBytes": 13596523,
+ "totalMidFineBytes": 45028887,
+ "files": {
+  "world/coarse/0_0.coarse.bin": "d9d8ea569bbcebebac501c8ac9fb29aa3cbc0e4869160e8fd5e8d6bb8b294c39",
+  "world/coarse/0_0.mid.bin": "2d743bfae8107d0261e6fb26f14ea0a0b632522a2bbaa05c2fd2801035776456",
+  "world/coarse/0_0.mid-fine.bin": "be3c228835fbe1f224bb0af8c1e056ccadc0f2586adc09faa2de45726ec38665",
+  "world/coarse/-1_0.coarse.bin": "52601b8e52077bc040ad39025835591473b4153834440d04f99f82fd4119ad96",
+  "world/coarse/-1_-1.coarse.bin": "33c24e75e3358469e929820991c0b248ad76dfc8df1328e19427df9a7406cb84",
+  "world/coarse/0_-1.coarse.bin": "a3ec32ea300c84f9633c26c99dfacd2daa8cb401719592e7d3ba1d88b86d5b5f",
+  "world/coarse/1_-1.coarse.bin": "d98f48b2ac1f49b8107396ed5bd5b3ba59f7f7e3e91d3e9c9864e0c252c38edf",
+  "world/coarse/-1_1.coarse.bin": "150225b6d462d60963c7cabf73ade5d0a9631bda86cb1f46b641775712dfe53f",
+  "world/coarse/0_1.coarse.bin": "ee217fb30896b60806627b8ae82eea76975ebd5c0203dc76b5c4be2907b5965e",
+  "world/coarse/-2_-1.coarse.bin": "45aeeb1f80e8fd987446065316cd0cce0be89292d78a991a4f527bdab5ca3aab",
+  "world/coarse/-2_0.coarse.bin": "e773e7b2485c5ead3d5408d420013df5b1ae0e0075a52cb5d3821052bb829ce2",
+  "world/coarse/-2_1.coarse.bin": "77cbc5a4bafd84e6457d1f3c08f259325466023be66017e675a14cb44885cbaf",
+  "world/coarse/0_-2.coarse.bin": "270c9098036329d8636e5cabf646bb9ad21fcbd1fe1ffc395d5fd5d071c57252",
+  "world/coarse/-3_0.coarse.bin": "ea6fd6df099cfde674e0d443e3c7e5febcad56aa29a5c408facbe82aaa3c1e57"
+ }
+}

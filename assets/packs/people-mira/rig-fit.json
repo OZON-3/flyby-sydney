@@ -1,0 +1,983 @@
+{
+ "name": "walker-humanoid",
+ "version": 1,
+ "frame": "glTF / three.js: Y up, the character faces +Z, its left is +X. Metres.",
+ "rest_pose": "A-pose: arms 45 degrees below horizontal, palms facing down and in, thumbs forward; legs straight and parallel; feet flat with the soles on y = 0.",
+ "body": {
+  "height": 1.8,
+  "hip_joint_height": 0.9,
+  "shoulder_joint_height": 1.43,
+  "shoulder_line": 1.44,
+  "chin": 1.51,
+  "head_height": 0.29,
+  "head_fraction_of_height": 0.161,
+  "hip_joint_spacing": 0.18,
+  "shoulder_joint_spacing": 0.34,
+  "ankle_height": 0.1,
+  "leg_length_hip_to_ankle": 0.8006,
+  "arm_length_shoulder_to_fingertip": 0.73,
+  "hand_length": 0.2,
+  "shoe_length": 0.3,
+  "backpack_bone": "pivots at the top of the straps (y 1.40, z -0.13); the pack body is 0.30 x 0.42 x 0.13 m behind the upper chest"
+ },
+ "limits_from_brief": "Height 1.80 m; hips 0.90 m and shoulders 1.44 m within +-5% (car seat and jet cockpit fit them); head up to about 1/6 of the height; hands and shoes up to +20%.",
+ "sole_points": {
+  "left": {
+   "heel": {
+    "rest": [
+     0.16699922800064088,
+     0.0,
+     -0.1365144942998886
+    ],
+    "bone": "leftFoot"
+   },
+   "ball": {
+    "rest": [
+     0.16699922800064088,
+     0.0,
+     0.06219481974840163
+    ],
+    "bone": "leftFoot"
+   },
+   "tip": {
+    "rest": [
+     0.16699922800064088,
+     0.0,
+     0.14449881148338317
+    ],
+    "bone": "leftToes"
+   }
+  },
+  "right": {
+   "heel": {
+    "rest": [
+     -0.16913389384746552,
+     0.0,
+     -0.1348106061220169
+    ],
+    "bone": "rightFoot"
+   },
+   "ball": {
+    "rest": [
+     -0.16913389384746552,
+     0.0,
+     0.06248491555452346
+    ],
+    "bone": "rightFoot"
+   },
+   "tip": {
+    "rest": [
+     -0.16913389384746552,
+     0.0,
+     0.14418299627304076
+    ],
+    "bone": "rightToes"
+   }
+  }
+ },
+ "skinning": {
+  "rule": "Skin the walker to these joints by name. Keep the rest pose and joint positions; a mesh may be fuller or slimmer around them. Weight 'root' with nothing. The backpack mesh goes on 'backpack'; its straps on 'upperChest'. Fingers bend as one mitten on 'leftFingers'/'rightFingers'.",
+  "joint_order_in_glb": [
+   "root",
+   "hips",
+   "leftUpperLeg",
+   "leftLowerLeg",
+   "leftFoot",
+   "leftToes",
+   "rightUpperLeg",
+   "rightLowerLeg",
+   "rightFoot",
+   "rightToes",
+   "spine",
+   "chest",
+   "upperChest",
+   "backpack",
+   "leftShoulder",
+   "leftUpperArm",
+   "leftLowerArm",
+   "leftHand",
+   "leftFingers",
+   "leftThumb",
+   "neck",
+   "head",
+   "rightShoulder",
+   "rightUpperArm",
+   "rightLowerArm",
+   "rightHand",
+   "rightFingers",
+   "rightThumb"
+  ]
+ },
+ "bones": [
+  {
+   "name": "root",
+   "parent": null,
+   "head": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tail": [
+    0.0,
+    0.0,
+    0.18
+   ],
+   "length": 0.18,
+   "rest_local": {
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "rotation_xyzw": [
+     0,
+     0.707107,
+     0.707107,
+     0
+    ]
+   },
+   "deform": false,
+   "local_axes": "Y along the bone; Z up in the rest pose",
+   "drives_from_cmu": null
+  },
+  {
+   "name": "hips",
+   "parent": "root",
+   "head": [
+    0.0,
+    0.95,
+    0.0
+   ],
+   "tail": [
+    0.0,
+    1.0299999713897705,
+    -0.004999999888241291
+   ],
+   "length": 0.0802,
+   "rest_local": {
+    "translation": [
+     0.0,
+     0.0,
+     0.95
+    ],
+    "rotation_xyzw": [
+     0.0,
+     -0.684698,
+     -0.728827,
+     0.0
+    ]
+   },
+   "deform": true,
+   "local_axes": "Y along the bone; Z forward (+Z) in the rest pose",
+   "drives_from_cmu": "root"
+  },
+  {
+   "name": "spine",
+   "parent": "hips",
+   "head": [
+    0.0,
+    1.0324,
+    -0.09009
+   ],
+   "tail": [
+    0.0,
+    1.152400016784668,
+    -0.09509000182151794
+   ],
+   "length": 0.1201,
+   "rest_local": {
+    "translation": [
+     0.0,
+     0.087859,
+     -0.084775
+    ],
+    "rotation_xyzw": [
+     0.010388,
+     0.0,
+     0.0,
+     0.999946
+    ]
+   },
+   "deform": true,
+   "local_axes": "Y along the bone; Z forward (+Z) in the rest pose",
+   "drives_from_cmu": "lowerback"
+  },
+  {
+   "name": "chest",
+   "parent": "spine",
+   "head": [
+    0.0,
+    1.15601,
+    -0.07735
+   ],
+   "tail": [
+    0.0,
+    1.2760100364685059,
+    -0.07934999465942383
+   ],
+   "length": 0.12,
+   "rest_local": {
+    "translation": [
+     0.0,
+     0.122972,
+     0.017875
+    ],
+    "rotation_xyzw": [
+     0.012488,
+     -0.0,
+     0.0,
+     0.999922
+    ]
+   },
+   "deform": true,
+   "local_axes": "Y along the bone; Z forward (+Z) in the rest pose",
+   "drives_from_cmu": "upperback"
+  },
+  {
+   "name": "upperChest",
+   "parent": "chest",
+   "head": [
+    0.0,
+    1.27961,
+    -0.09166
+   ],
+   "tail": [
+    0.0,
+    1.4496101140975952,
+    -0.0996600016951561
+   ],
+   "length": 0.1702,
+   "rest_local": {
+    "translation": [
+     0.0,
+     0.123821,
+     -0.012248
+    ],
+    "rotation_xyzw": [
+     -0.015179,
+     0.0,
+     -0.0,
+     0.999885
+    ]
+   },
+   "deform": true,
+   "local_axes": "Y along the bone; Z forward (+Z) in the rest pose",
+   "drives_from_cmu": "thorax"
+  },
+  {
+   "name": "neck",
+   "parent": "upperChest",
+   "head": [
+    0.0,
+    1.45472,
+    -0.08121
+   ],
+   "tail": [
+    0.0,
+    1.5547199249267578,
+    -0.06121000275015831
+   ],
+   "length": 0.102,
+   "rest_local": {
+    "translation": [
+     0.0,
+     0.174425,
+     0.01867
+    ],
+    "rotation_xyzw": [
+     0.121906,
+     -0.0,
+     0.0,
+     0.992542
+    ]
+   },
+   "deform": true,
+   "local_axes": "Y along the bone; Z forward (+Z) in the rest pose",
+   "drives_from_cmu": "lowerneck"
+  },
+  {
+   "name": "head",
+   "parent": "neck",
+   "head": [
+    0.0,
+    1.55773,
+    -0.08121
+   ],
+   "tail": [
+    0.0,
+    1.8177299499511719,
+    -0.08121000230312347
+   ],
+   "length": 0.26,
+   "rest_local": {
+    "translation": [
+     0.0,
+     0.101009,
+     -0.020202
+    ],
+    "rotation_xyzw": [
+     -0.098538,
+     -0.0,
+     -0.0,
+     0.995133
+    ]
+   },
+   "deform": true,
+   "local_axes": "Y along the bone; Z forward (+Z) in the rest pose",
+   "drives_from_cmu": "head"
+  },
+  {
+   "name": "leftShoulder",
+   "parent": "upperChest",
+   "head": [
+    0.025,
+    1.41352,
+    -0.09966
+   ],
+   "tail": [
+    0.17000000178813934,
+    1.443519949913025,
+    -0.10965999960899353
+   ],
+   "length": 0.1484,
+   "rest_local": {
+    "translation": [
+     0.025,
+     0.134138,
+     -0.001696
+    ],
+    "rotation_xyzw": [
+     -0.007913,
+     0.036116,
+     -0.630391,
+     0.775397
+    ]
+   },
+   "deform": true,
+   "local_axes": "Y along the bone; Z forward (+Z) in the rest pose",
+   "drives_from_cmu": "lclavicle"
+  },
+  {
+   "name": "leftUpperArm",
+   "parent": "leftShoulder",
+   "head": [
+    0.175,
+    1.4438,
+    -0.06362
+   ],
+   "tail": [
+    0.35391,
+    1.24925,
+    -0.03591
+   ],
+   "length": 0.26575610213818235,
+   "rest_local": {
+    "translation": [
+     0.000739,
+     0.150248,
+     0.046269
+    ],
+    "rotation_xyzw": [
+     0.029668,
+     0.016005,
+     -0.474505,
+     0.879607
+    ]
+   },
+   "deform": true,
+   "local_axes": "Y along the bone; Z forward (+Z) in the rest pose",
+   "drives_from_cmu": "lhumerus"
+  },
+  {
+   "name": "leftLowerArm",
+   "parent": "leftUpperArm",
+   "head": [
+    0.35391,
+    1.24925,
+    -0.03591
+   ],
+   "tail": [
+    0.52454,
+    1.08733,
+    0.01486
+   ],
+   "length": 0.24064559409101344,
+   "rest_local": {
+    "translation": [
+     0.011059,
+     0.264076,
+     0.02771
+    ],
+    "rotation_xyzw": [
+     0.0,
+     -0.0,
+     -0.0,
+     1
+    ]
+   },
+   "deform": true,
+   "local_axes": "Y along the bone; Z forward (+Z) in the rest pose",
+   "drives_from_cmu": "lradius"
+  },
+  {
+   "name": "leftHand",
+   "parent": "leftLowerArm",
+   "head": [
+    0.52454,
+    1.08733,
+    0.01486
+   ],
+   "tail": [
+    0.59351,
+    1.0074,
+    0.04947
+   ],
+   "length": 0.11110132679388844,
+   "rest_local": {
+    "translation": [
+     -0.006159,
+     0.235148,
+     0.05077
+    ],
+    "rotation_xyzw": [
+     0.0,
+     -0.0,
+     0.0,
+     1
+    ]
+   },
+   "deform": true,
+   "local_axes": "Y along the bone; Z forward (+Z) in the rest pose",
+   "drives_from_cmu": "lhand"
+  },
+  {
+   "name": "leftFingers",
+   "parent": "leftHand",
+   "head": [
+    0.59351,
+    1.0074,
+    0.04947
+   ],
+   "tail": [
+    0.6607099771499634,
+    0.9402000308036804,
+    0.049469999969005585
+   ],
+   "length": 0.095,
+   "rest_local": {
+    "translation": [
+     0.00775,
+     0.105288,
+     0.03461
+    ],
+    "rotation_xyzw": [
+     -0.0,
+     0.0,
+     -0.0,
+     1
+    ]
+   },
+   "deform": true,
+   "local_axes": "Y along the bone; Z forward (+Z) in the rest pose",
+   "drives_from_cmu": null
+  },
+  {
+   "name": "leftThumb",
+   "parent": "leftHand",
+   "head": [
+    0.55361,
+    1.04072,
+    0.05803
+   ],
+   "tail": [
+    0.5736100077629089,
+    1.010719895362854,
+    0.11303000152111053
+   ],
+   "length": 0.0658,
+   "rest_local": {
+    "translation": [
+     0.012403,
+     0.053514,
+     0.04317
+    ],
+    "rotation_xyzw": [
+     0.417799,
+     -0.333302,
+     -0.237997,
+     0.810994
+    ]
+   },
+   "deform": true,
+   "local_axes": "Y along the bone; Z up in the rest pose",
+   "drives_from_cmu": null
+  },
+  {
+   "name": "rightShoulder",
+   "parent": "upperChest",
+   "head": [
+    -0.025,
+    1.41352,
+    -0.09966
+   ],
+   "tail": [
+    -0.17000000178813934,
+    1.443519949913025,
+    -0.10965999960899353
+   ],
+   "length": 0.1484,
+   "rest_local": {
+    "translation": [
+     -0.025,
+     0.134138,
+     -0.001696
+    ],
+    "rotation_xyzw": [
+     -0.007913,
+     -0.036116,
+     0.630391,
+     0.775397
+    ]
+   },
+   "deform": true,
+   "local_axes": "Y along the bone; Z forward (+Z) in the rest pose",
+   "drives_from_cmu": "rclavicle"
+  },
+  {
+   "name": "rightUpperArm",
+   "parent": "rightShoulder",
+   "head": [
+    -0.175,
+    1.4438,
+    -0.06362
+   ],
+   "tail": [
+    -0.35391,
+    1.24925,
+    -0.03591
+   ],
+   "length": 0.26575610213818235,
+   "rest_local": {
+    "translation": [
+     -0.000739,
+     0.150248,
+     0.046269
+    ],
+    "rotation_xyzw": [
+     0.029668,
+     -0.016005,
+     0.474505,
+     0.879607
+    ]
+   },
+   "deform": true,
+   "local_axes": "Y along the bone; Z forward (+Z) in the rest pose",
+   "drives_from_cmu": "rhumerus"
+  },
+  {
+   "name": "rightLowerArm",
+   "parent": "rightUpperArm",
+   "head": [
+    -0.35391,
+    1.24925,
+    -0.03591
+   ],
+   "tail": [
+    -0.52454,
+    1.08733,
+    0.01486
+   ],
+   "length": 0.24064559409101344,
+   "rest_local": {
+    "translation": [
+     -0.011059,
+     0.264076,
+     0.02771
+    ],
+    "rotation_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1
+    ]
+   },
+   "deform": true,
+   "local_axes": "Y along the bone; Z forward (+Z) in the rest pose",
+   "drives_from_cmu": "rradius"
+  },
+  {
+   "name": "rightHand",
+   "parent": "rightLowerArm",
+   "head": [
+    -0.52454,
+    1.08733,
+    0.01486
+   ],
+   "tail": [
+    -0.59351,
+    1.0074,
+    0.04947
+   ],
+   "length": 0.11110132679388844,
+   "rest_local": {
+    "translation": [
+     0.006159,
+     0.235148,
+     0.05077
+    ],
+    "rotation_xyzw": [
+     0.0,
+     0.0,
+     -0.0,
+     1
+    ]
+   },
+   "deform": true,
+   "local_axes": "Y along the bone; Z forward (+Z) in the rest pose",
+   "drives_from_cmu": "rhand"
+  },
+  {
+   "name": "rightFingers",
+   "parent": "rightHand",
+   "head": [
+    -0.59351,
+    1.0074,
+    0.04947
+   ],
+   "tail": [
+    -0.6607099771499634,
+    0.9402000308036804,
+    0.049469999969005585
+   ],
+   "length": 0.095,
+   "rest_local": {
+    "translation": [
+     -0.00775,
+     0.105288,
+     0.03461
+    ],
+    "rotation_xyzw": [
+     -0.0,
+     -0.0,
+     0.0,
+     1
+    ]
+   },
+   "deform": true,
+   "local_axes": "Y along the bone; Z forward (+Z) in the rest pose",
+   "drives_from_cmu": null
+  },
+  {
+   "name": "rightThumb",
+   "parent": "rightHand",
+   "head": [
+    -0.55361,
+    1.04072,
+    0.05803
+   ],
+   "tail": [
+    -0.5736100077629089,
+    1.010719895362854,
+    0.11303000152111053
+   ],
+   "length": 0.0658,
+   "rest_local": {
+    "translation": [
+     -0.012403,
+     0.053514,
+     0.04317
+    ],
+    "rotation_xyzw": [
+     0.417799,
+     0.333302,
+     0.237997,
+     0.810994
+    ]
+   },
+   "deform": true,
+   "local_axes": "Y along the bone; Z up in the rest pose",
+   "drives_from_cmu": null
+  },
+  {
+   "name": "leftUpperLeg",
+   "parent": "hips",
+   "head": [
+    0.12789,
+    0.9,
+    -0.05867
+   ],
+   "tail": [
+    0.12789000570774078,
+    0.5,
+    -0.048670001327991486
+   ],
+   "length": 0.4001,
+   "rest_local": {
+    "translation": [
+     0.12789,
+     -0.046243,
+     -0.061675
+    ],
+    "rotation_xyzw": [
+     0.0,
+     0.018711,
+     -0.999825,
+     0.0
+    ]
+   },
+   "deform": true,
+   "local_axes": "Y along the bone; Z forward (+Z) in the rest pose",
+   "drives_from_cmu": "lfemur"
+  },
+  {
+   "name": "leftLowerLeg",
+   "parent": "leftUpperLeg",
+   "head": [
+    0.12789,
+    0.5,
+    -0.05867
+   ],
+   "tail": [
+    0.12789000570774078,
+    0.09999999403953552,
+    -0.07866999506950378
+   ],
+   "length": 0.4005,
+   "rest_local": {
+    "translation": [
+     0.0,
+     0.399875,
+     -0.009996
+    ],
+    "rotation_xyzw": [
+     -0.037468,
+     0.0,
+     -0.0,
+     0.999298
+    ]
+   },
+   "deform": true,
+   "local_axes": "Y along the bone; Z forward (+Z) in the rest pose",
+   "drives_from_cmu": "ltibia"
+  },
+  {
+   "name": "leftFoot",
+   "parent": "leftLowerLeg",
+   "head": [
+    0.12789,
+    0.1,
+    -0.05867
+   ],
+   "tail": [
+    0.1328900009393692,
+    0.030000001192092896,
+    0.09133000671863556
+   ],
+   "length": 0.1656,
+   "rest_local": {
+    "translation": [
+     0.0,
+     0.399501,
+     0.019976
+    ],
+    "rotation_xyzw": [
+     0.558086,
+     -0.01427,
+     0.008597,
+     0.829616
+    ]
+   },
+   "deform": true,
+   "local_axes": "Y along the bone; Z up in the rest pose",
+   "drives_from_cmu": "lfoot"
+  },
+  {
+   "name": "leftToes",
+   "parent": "leftFoot",
+   "head": [
+    0.16741,
+    0.03,
+    0.0613
+   ],
+   "tail": [
+    0.16740999341011048,
+    0.02500000037252903,
+    0.14629998803138733
+   ],
+   "length": 0.0851,
+   "rest_local": {
+    "translation": [
+     -0.035501,
+     0.139446,
+     -0.0122
+    ],
+    "rotation_xyzw": [
+     0.187683,
+     0.004083,
+     -0.016152,
+     0.982088
+    ]
+   },
+   "deform": true,
+   "local_axes": "Y along the bone; Z up in the rest pose",
+   "drives_from_cmu": "ltoes"
+  },
+  {
+   "name": "rightUpperLeg",
+   "parent": "hips",
+   "head": [
+    -0.12789,
+    0.9,
+    -0.05867
+   ],
+   "tail": [
+    -0.12789000570774078,
+    0.5,
+    -0.048670001327991486
+   ],
+   "length": 0.4001,
+   "rest_local": {
+    "translation": [
+     -0.12789,
+     -0.046243,
+     -0.061675
+    ],
+    "rotation_xyzw": [
+     0.0,
+     0.018711,
+     -0.999825,
+     0.0
+    ]
+   },
+   "deform": true,
+   "local_axes": "Y along the bone; Z forward (+Z) in the rest pose",
+   "drives_from_cmu": "rfemur"
+  },
+  {
+   "name": "rightLowerLeg",
+   "parent": "rightUpperLeg",
+   "head": [
+    -0.12789,
+    0.5,
+    -0.05867
+   ],
+   "tail": [
+    -0.12789000570774078,
+    0.09999999403953552,
+    -0.07866999506950378
+   ],
+   "length": 0.4005,
+   "rest_local": {
+    "translation": [
+     0.0,
+     0.399875,
+     -0.009996
+    ],
+    "rotation_xyzw": [
+     -0.037468,
+     0.0,
+     -0.0,
+     0.999298
+    ]
+   },
+   "deform": true,
+   "local_axes": "Y along the bone; Z forward (+Z) in the rest pose",
+   "drives_from_cmu": "rtibia"
+  },
+  {
+   "name": "rightFoot",
+   "parent": "rightLowerLeg",
+   "head": [
+    -0.12789,
+    0.1,
+    -0.05867
+   ],
+   "tail": [
+    -0.1328900009393692,
+    0.030000001192092896,
+    0.09133000671863556
+   ],
+   "length": 0.1656,
+   "rest_local": {
+    "translation": [
+     0.0,
+     0.399501,
+     0.019976
+    ],
+    "rotation_xyzw": [
+     0.558086,
+     0.01427,
+     -0.008597,
+     0.829616
+    ]
+   },
+   "deform": true,
+   "local_axes": "Y along the bone; Z up in the rest pose",
+   "drives_from_cmu": "rfoot"
+  },
+  {
+   "name": "rightToes",
+   "parent": "rightFoot",
+   "head": [
+    -0.16741,
+    0.03,
+    0.0613
+   ],
+   "tail": [
+    -0.16740999341011048,
+    0.02500000037252903,
+    0.14629998803138733
+   ],
+   "length": 0.0851,
+   "rest_local": {
+    "translation": [
+     0.035501,
+     0.139446,
+     -0.0122
+    ],
+    "rotation_xyzw": [
+     0.187683,
+     -0.004083,
+     0.016152,
+     0.982088
+    ]
+   },
+   "deform": true,
+   "local_axes": "Y along the bone; Z up in the rest pose",
+   "drives_from_cmu": "rtoes"
+  },
+  {
+   "name": "backpack",
+   "parent": "upperChest",
+   "head": [
+    0.0,
+    1.4,
+    -0.13
+   ],
+   "tail": [
+    0.0,
+    1.0,
+    -0.1899999976158142
+   ],
+   "length": 0.4045,
+   "rest_local": {
+    "translation": [
+     0.0,
+     0.122059,
+     -0.032638
+    ],
+    "rotation_xyzw": [
+     -0.0,
+     -0.097801,
+     0.995206,
+     0.0
+    ]
+   },
+   "deform": true,
+   "local_axes": "Y along the bone; Z forward (+Z) in the rest pose",
+   "drives_from_cmu": null
+  }
+ ],
+ "fit_notes": "Hi3D city person: uniformly scaled into the rig space (crotch 0.80 m), joints measured from the mesh by tools/hi3d/pose.py. Names, hierarchy and rest rotations are rig/humanoid.json.",
+ "rig_space_height": 1.9610373973846436
+}
