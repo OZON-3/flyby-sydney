@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "description": "OI-118 runtime-configurable device tier selection, graceful GPU step-down, and tier budget contract for Flyby Sydney. Loaded at boot via ?tierConfig=/tiers.json without a rebuild; applyRuntimeTierOverrides() validates every TierConfig field and ignores schema metadata cleanly.",
+  "forceCpu": false,
+  "forceTier": "auto",
+  "liteAutoEnabled": false,
+  "fallbackCpuWhenLiteUnverified": false,
+  "liteGpuPatterns": [
+    "mali-g72",
+    "mali-g71",
+    "mali-t8*",
+    "adreno 5*",
+    "adreno 61*",
+    "adreno 62*",
+    "adreno 63*",
+    "powervr",
+    "apple a10",
+    "apple a11"
+  ],
+  "liteMaxMemoryGB": 4,
+  "liteMaxCores": 0,
+  "stepDown": {
+    "enabled": true,
+    "dropBelowFps": 45,
+    "dropAfterSec": 4,
+    "raiseAtFps": 56,
+    "raiseAfterSec": 30,
+    "minHoldSec": 60,
+    "maxStepDowns": 2,
+    "maxFrameSec": 0.25,
+    "fpsSmoothingSec": 1,
+    "smoothScaleStep": 0.85,
+    "minScaleFactor": 0.72,
+    "onlyAtTransition": true,
+    "allowCpuFallback": false,
+    "cpuFallbackBelowFps": 24,
+    "cpuFallbackAfterSec": 8,
+    "simulateSlowMs": 0
+  },
+  "tierBudgets": {
+    "lite": {
+      "description": "Pixel B GPU tier for Lite-class mobile GPUs (reference: Galaxy S9+ Mali-G72). Remains gated behind liteAutoEnabled=false until physical S9+ hardware verification passes.",
+      "referenceDevices": [
+        "Galaxy S9+ (Mali-G72)"
+      ],
+      "pageGpuMiB": 192,
+      "residentGpuMiB": 48,
+      "cpuHeapMiB": 16,
+      "drawCalls": 48,
+      "triangles": 400000,
+      "maxTextureSize": 512,
+      "targetFrameMs": 16.67
+    },
+    "smoothB": {
+      "description": "Default Smooth B GPU tier (0.4x internal scale, bilinear compositor, CAS sharpen, FXAA, soft outlines) for modern phones, tablets, and desktops.",
+      "referenceDevices": [
+        "iPhone 16 Pro Max",
+        "Galaxy Tab S10+"
+      ],
+      "pageGpuMiB": 320,
+      "residentGpuMiB": 96,
+      "cpuHeapMiB": 32,
+      "drawCalls": 80,
+      "triangles": 1600000,
+      "maxTextureSize": 1024,
+      "targetFrameMs": 16.67
+    },
+    "cpu": {
+      "description": "Classic 2D CPU renderer fallback and player-selectable Classic Display mode.",
+      "referenceDevices": [
+        "Any browser without WebGL2 or with Classic selected"
+      ],
+      "jsHeapMiB": 256,
+      "targetFrameMs": 16.67
+    }
+  },
+  "fallbackCeilings": {
+    "description": "Runtime memory, shader-compilation, and frame-pacing ceilings enforced by tier parity verification and graceful GPU step-down.",
+    "litePageGpuMiB": 192,
+    "smoothBPageGpuMiB": 320,
+    "classicJsHeapMiB": 256,
+    "maxProgramsMadeInPlay": 0,
+    "minScaleFactor": 0.72,
+    "cpuFallbackBelowFps": 24,
+    "cpuFallbackAfterSec": 8,
+    "allowCpuFallback": false
+  },
+  "deviceRules": {
+    "description": "Boundary-aware WebGL UNMASKED_RENDERER_WEBGL matching and coarse-pointer memory/core heuristics (implemented in src/ui/quality.ts matchesGpuPattern & selectDeviceTier).",
+    "precedence": [
+      "url-renderer-override",
+      "url-tier-override",
+      "url-smooth-override",
+      "runtime-forceCpu-or-forceTier",
+      "stored-display-preference",
+      "hardware-classification",
+      "default-smoothB"
+    ],
+    "referenceExpectations": {
+      "galaxyS9Plus": {
+        "glRenderer": "Mali-G72",
+        "coarsePointer": true,
+        "deviceMemoryGB": 6,
+        "liteClassDevice": true,
+        "tierWhenLiteAutoFalse": "smoothB",
+        "tierWhenLiteAutoTrue": "lite"
+      },
+      "iphone16ProMax": {
+        "glRenderer": "Apple GPU",
+        "coarsePointer": true,
+        "deviceMemoryGB": 0,
+        "liteClassDevice": false,
+        "tierWhenLiteAutoFalse": "smoothB",
+        "tierWhenLiteAutoTrue": "smoothB"
+      },
+      "galaxyTabS10Plus": {
+        "glRenderer": "Mali-G720-Immortalis MC12",
+        "coarsePointer": true,
+        "deviceMemoryGB": 8,
+        "liteClassDevice": false,
+        "tierWhenLiteAutoFalse": "smoothB",
+        "tierWhenLiteAutoTrue": "smoothB"
+      }
+    },
+    "notes": [
+      "liteAutoEnabled stays false until the Galaxy S9+ physical hardware gate passes; explicit ?tier=lite or ?set=smooth.on:false still enters Lite cleanly.",
+      "Boundary-aware GPU pattern matching ensures 'mali-g72' matches 'Mali-G72 MP18' without false-matching 'Mali-G720-Immortalis MC12'.",
+      "Trailing '*' denotes a GPU family prefix (for example 'adreno 5*' matches 'Adreno (TM) 540' and not 'Adreno (TM) 750').",
+      "Step-down transitions commit only at view/mode cuts with wide deadband (dropBelowFps=45, raiseAtFps=56, minHoldSec=60) so a 5-minute soak never oscillates."
+    ]
+  }
+}
