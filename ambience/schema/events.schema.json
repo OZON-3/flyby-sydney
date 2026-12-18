@@ -177,6 +177,17 @@
             "maxLength": 600,
             "description": "Event hero photo for the card, if verified. Also checked: an https:// link."
           },
+          "imageUrls": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 600,
+              "description": "Verified https:// gallery photo. Also checked: an https:// link."
+            },
+            "maxItems": 8,
+            "description": "Optional multi-photo gallery for the event card and radar detail sheet."
+          },
           "seriesId": {
             "type": "string",
             "pattern": "^[A-Za-z0-9][A-Za-z0-9._:@-]{0,127}$",
