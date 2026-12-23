@@ -10,7 +10,14 @@ This repository holds only the built game. The events are invented samples at re
 **Test build.** The game now draws the city with its new renderer. Some things are not finished yet; the game lists
 them the first time it opens. To play on the usual renderer, add `?renderer=cpu` to the address.
 
-**New in this build (14 Dec 2026):** fuller soft volumetric clouds with carved flight tunnels and wingtip spirals;
+**New in this build (23 Dec 2026):** Harbour UI & flight HUD redesign featuring illustrated Sydney Harbour launch
+artwork, Koala radio operator and Kangaroo pilot (with instant Radar launch and bottom-up Kangaroo 3D loading gauge),
+golden-ratio continuous radar sweep with bearing-synchronised event pings, illustrated event postcards, and responsive
+phone and tablet layouts; sustained 60 fps jet landscape upgrades (realistic earth/rocky banks, weathered asphalt &
+lane markings, varied tree species crowns, detailed rooftops, softer volumetric clouds with overhead seam fix, and
+seamless stitched building roofs across chunk boundaries).
+
+**Earlier (14 Dec 2026):** fuller soft volumetric clouds with carved flight tunnels and wingtip spirals;
 city-wide solid hillside roads, flush walking/driving ground sync, visible street fences/walls/hedges/bollards, and
 longer daytime building window visibility; walking Sydney pedestrians, amphibious Coralback boating and harbour jet skis
 with fluid wakes, Sydney glass bus shelters, restored Georgian Parliament House on Macquarie St, the Harbour Bridge
