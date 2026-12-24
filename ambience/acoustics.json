@@ -80,6 +80,34 @@
       },
       "profileId": "wharf-shed",
       "transitionSec": 0.8
+    },
+    {
+      "id": "ac-bridge-main-span",
+      "revision": 1,
+      "sample": true,
+      "where": {
+        "kind": "circle",
+        "lat": -33.8523,
+        "lng": 151.2108,
+        "radiusMetres": 130,
+        "edgeMetres": 45
+      },
+      "profileId": "under-deck",
+      "transitionSec": 0.9
+    },
+    {
+      "id": "ac-cbd-george-canyon",
+      "revision": 1,
+      "sample": true,
+      "where": {
+        "kind": "circle",
+        "lat": -33.8678,
+        "lng": 151.2072,
+        "radiusMetres": 260,
+        "edgeMetres": 80
+      },
+      "profileId": "cbd-canyon",
+      "transitionSec": 1.2
     }
   ]
 }

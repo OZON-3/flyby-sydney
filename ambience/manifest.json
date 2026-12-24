@@ -17,9 +17,9 @@
       "feed": "patches",
       "file": "patches.json",
       "schemaVersion": 1,
-      "sha256": "2d0b2d3958a7a6a6af9c985c5a18f376cd94539708c9344a178ffc49d4561e92",
-      "bytes": 37216,
-      "records": 61
+      "sha256": "51c771f347102dc301fd969da05fe0fdea20b100faa4c8fcf462095914f13de2",
+      "bytes": 46323,
+      "records": 66
     },
     {
       "feed": "player-sound",
@@ -65,9 +65,9 @@
       "feed": "acoustics",
       "file": "acoustics.json",
       "schemaVersion": 1,
-      "sha256": "59f46aad7cc48255b43412c5dc1f1ab6fde0a9eff7b6dd11d9d8b32d48cc3eb4",
-      "bytes": 1682,
-      "records": 4
+      "sha256": "76e7637ba361fffdb2d6b857368c239ffaf2c630909a0b367f9c1709d7d50b80",
+      "bytes": 2297,
+      "records": 6
     },
     {
       "feed": "haptics",

@@ -80,3 +80,41 @@ The banks are made from the pages' high-quality MP3 previews (Freesound's origin
 music before its start, so it loops without a seam, followed by its first 3 s again. The screams are high-passed at
 300 Hz, faded and loudness-matched. Each bank is published as Ogg Opus (`.ogg`) and as AAC in MP4 (`.m4a`), and the
 game uses the format the browser plays. The previews themselves are not kept in the repository.
+
+## Weather, Sydney harbour ambience, vehicles & tactile UI (`weather/`, `world/`, `vehicles/`, `ui/tactile.*`)
+
+Added 24 Dec 2026 for the hybrid real-recording + procedural DSP audio overhaul. Every recording below was verified on
+its source page as **Creative Commons CC0 1.0** (https://creativecommons.org/publicdomain/zero/1.0/) before conversion
+by `flyby-sydney-lab/audio-sources/convert-premium.mjs`. Credit is not required; we credit every author anyway.
+
+| Files | Source | Author | Licence |
+|---|---|---|---|
+| `weather/rain-light.*` | Regen in St Peter Salzburg (https://freesound.org/people/Marschal/sounds/870322/) | Marschal | CC0 1.0 |
+| `weather/rain-heavy.*` | Heavy Rain Downpour (https://freesound.org/people/Alex_hears_things/sounds/812615/) | Alex_hears_things | CC0 1.0 |
+| `weather/thunder.*` (take 1) | Thunderclap (https://freesound.org/people/Fission9/sounds/534023/) | Fission9 | CC0 1.0 |
+| `weather/thunder.*` (take 2) | Booming Thunder in Distance (https://freesound.org/people/Fugeni/sounds/559804/) | Fugeni | CC0 1.0 |
+| `weather/thunder.*` (take 3) | May Thunder (https://freesound.org/people/Ekirey/sounds/876040/) | Ekirey | CC0 1.0 |
+| `world/harbour-lap.*` | Water_Lapping_Windy_Day_Gore_Creek_2.wav — Lane Cove River, Sydney Harbour (https://freesound.org/people/DangerLaef/sounds/692542/) | DangerLaef | CC0 1.0 |
+| `world/surf.*` | waves on seawall 01 (https://freesound.org/people/Mobius_Play109/sounds/649996/) | Mobius_Play109 | CC0 1.0 |
+| `world/ferry-wake.*` | back of ferry boat.wav (https://freesound.org/people/mrmayo/sounds/74916/) | mrmayo | CC0 1.0 |
+| `world/dawn-birds.*` | Morning Chorus.wav (https://freesound.org/people/samarobryn/sounds/467066/) | samarobryn | CC0 1.0 |
+| `world/water-splash.*` (takes 1–2) | Foley_Natural_Water_Jump_Mono.wav (https://freesound.org/people/Nox_Sound/sounds/585744/) | Nox_Sound | CC0 1.0 |
+| `world/water-splash.*` (take 3) | Water Splash in Lake 05.wav (https://freesound.org/people/vero.marengere/sounds/524524/) | vero.marengere | CC0 1.0 |
+| `world/water-splash.*` (takes 4–5) | Rocks Thrown in Water (https://freesound.org/people/Kraftaggregat/sounds/737644/) | Kraftaggregat | CC0 1.0 |
+| `world/gulls.*` (take 1) | Seagulls in Kiel.wav (https://freesound.org/people/svenne2000/sounds/507380/) | svenne2000 | CC0 1.0 |
+| `world/gulls.*` (take 2) | Seagulls_short.wav (https://freesound.org/people/Lydmakeren/sounds/510917/) | Lydmakeren | CC0 1.0 |
+| `world/gulls.*` (take 3) | seagull 2 fx.wav (https://freesound.org/people/Snapper4298/sounds/166710/) | Snapper4298 | CC0 1.0 |
+| `world/gulls.*` (take 4) | Seagulls.wav (https://freesound.org/people/nifvimp/sounds/680736/) | nifvimp | CC0 1.0 |
+| `world/ferry-horn.*` (take 1) | Ship Horn - Fog Horn - Cruise Ship Grand Princess (https://freesound.org/people/coalcon/sounds/636075/) | coalcon | CC0 1.0 |
+| `world/ferry-horn.*` (take 2) | Long Distant Foghorn.aiff (https://freesound.org/people/Danjocross/sounds/507471/) | Danjocross | CC0 1.0 |
+| `world/bell-tower.*` (take 1) | Church bells (https://freesound.org/people/Sadiquecat/sounds/827399/) | Sadiquecat | CC0 1.0 |
+| `world/bell-tower.*` (take 2) | Church Bell (https://freesound.org/people/LuzCuro/sounds/864202/) | LuzCuro | CC0 1.0 |
+| `vehicles/jet-texture.*` | Afterburner (https://freesound.org/people/TiesWijnen/sounds/413312/) | TiesWijnen | CC0 1.0 |
+| `vehicles/car-texture.*` | CarRumble1.wav (https://freesound.org/people/Gx3Gary/sounds/133831/) | Gx3Gary | CC0 1.0 |
+| `ui/tactile.*` (takes 1–3) | Impact Sounds 1.0: `impactSoft_medium_001`, `impactGlass_light_002`, `impactWood_light_001` (https://kenney.nl/assets/impact-sounds) | Kenney (www.kenney.nl) | CC0 1.0 |
+| `ui/tactile.*` (take 4) | Wind Chimes (Freesound pack 22415): `wind chimes - single 01.wav` (https://freesound.org/people/Anthousai/sounds/398494/) | Anthousai | CC0 1.0 |
+
+Loops are high-passed, equal-power crossfaded into seamless cycles, DC-removed, and integrated-loudness normalised to
+−24 LUFS; one-shot sprite takes are onset-aligned (2 ms pre-roll), raised-cosine faded, and normalised to −24 LUFS
+(loudest 100 ms, −1.5 dBFS peak ceiling). All banks ship as dual-format Ogg Opus (`.ogg`) + AAC-LC in MP4 (`.m4a`)
+and load lazily only after the first audio unlock gesture.

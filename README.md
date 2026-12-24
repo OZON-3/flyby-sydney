@@ -10,7 +10,15 @@ This repository holds only the built game. The events are invented samples at re
 **Test build.** The game now draws the city with its new renderer. Some things are not finished yet; the game lists
 them the first time it opens. To play on the usual renderer, add `?renderer=cpu` to the address.
 
-**New in this build (23 Dec 2026):** Harbour UI & flight HUD redesign featuring illustrated Sydney Harbour launch
+**New in this build (24 Dec 2026):** Hybrid real-recording (CC0 1.0) + upgraded WebAudio DSP sound overhaul: stereo
+architectural Convolver reverb (tunnels, bridge decks, CBD canyons, harbour walls) with warm bus mastering; deeper
+sub-bass jet afterburner with crisp turbo popping and real CC0 afterburner texture; aggressive cross-plane V8 muscle
+car engine and exhaust rumble; intensity-crossfaded stereo rain, wind gusts, and speed-of-sound lightning-synced
+thunder with tunnel/shelter muffling; Sydney harbour lap, coastal surf, Australian dawn birds, gulls, ferry horns,
+bell towers, and spatial water splashes; luminous launch swell and subtle tactile HUD/re-opened Radar cues while
+keeping the initial Launch Radar Portal 100% silent.
+
+**Earlier (23 Dec 2026):** Harbour UI & flight HUD redesign featuring illustrated Sydney Harbour launch
 artwork, Koala radio operator and Kangaroo pilot (with instant Radar launch and bottom-up Kangaroo 3D loading gauge),
 golden-ratio continuous radar sweep with bearing-synchronised event pings, illustrated event postcards, and responsive
 phone and tablet layouts; sustained 60 fps jet landscape upgrades (realistic earth/rocky banks, weathered asphalt &

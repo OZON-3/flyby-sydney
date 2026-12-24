@@ -8,81 +8,101 @@
   "records": [
     {
       "id": "jet-whine",
-      "revision": 3,
+      "revision": 4,
       "sample": true,
       "bus": "engine",
       "layers": [
         {
           "src": "osc-saw",
           "freqHz": 220,
-          "gain01": 0.1,
+          "gain01": 0.085,
+          "drive": 0.25,
           "filter": {
             "type": "lowpass",
-            "freqHz": 1500,
-            "q": 0.7
+            "freqHz": 1120,
+            "q": 0.9
           }
         },
         {
           "src": "osc-sine",
           "freqHz": 1320,
-          "gain01": 0.07
+          "gain01": 0.052,
+          "filter": {
+            "type": "bandpass",
+            "freqHz": 1320,
+            "q": 1.5
+          }
         }
       ]
     },
     {
       "id": "jet-roar",
-      "revision": 2,
+      "revision": 4,
       "sample": true,
       "bus": "engine",
       "layers": [
         {
           "src": "noise-brown",
-          "gain01": 0.6,
+          "gain01": 0.9,
+          "drive": 0.6,
           "filter": {
-            "type": "bandpass",
-            "freqHz": 180,
-            "q": 0.8
+            "type": "lowpass",
+            "freqHz": 235,
+            "q": 0.95
           }
         },
         {
           "src": "noise-pink",
-          "gain01": 0.12,
+          "gain01": 0.2,
+          "drive": 0.35,
           "filter": {
             "type": "bandpass",
-            "freqHz": 900,
-            "q": 0.8
+            "freqHz": 580,
+            "q": 0.75
           }
         }
       ]
     },
     {
       "id": "boost-crackle",
-      "revision": 3,
+      "revision": 6,
       "sample": true,
       "bus": "engine",
       "layers": [
         {
-          "src": "noise-white",
-          "gain01": 0.5,
+          "src": "osc-saw",
+          "freqHz": 48,
+          "gain01": 0.78,
+          "drive": 0.55,
           "filter": {
-            "type": "bandpass",
-            "freqHz": 1500,
-            "q": 0.6
+            "type": "lowpass",
+            "freqHz": 145,
+            "q": 1.3
+          }
+        },
+        {
+          "src": "noise-brown",
+          "gain01": 1,
+          "drive": 0.45,
+          "filter": {
+            "type": "lowpass",
+            "freqHz": 220,
+            "q": 1.15
           }
         },
         {
           "src": "noise-white",
-          "gain01": 0.25,
+          "gain01": 0.86,
           "filter": {
-            "type": "highpass",
-            "freqHz": 6000,
-            "q": 0.7
+            "type": "bandpass",
+            "freqHz": 1750,
+            "q": 0.55
           }
         }
       ],
       "amMod": {
         "rateHz": 18,
-        "depth01": 0.75
+        "depth01": 0.9
       }
     },
     {
@@ -233,7 +253,7 @@
         },
         {
           "src": "noise-white",
-          "gain01": 1.0,
+          "gain01": 1,
           "filter": {
             "type": "bandpass",
             "freqHz": 1500,
@@ -264,7 +284,7 @@
           "filter": {
             "type": "bandpass",
             "freqHz": 1400,
-            "q": 1.0
+            "q": 1
           }
         }
       ],
@@ -290,7 +310,7 @@
           "filter": {
             "type": "bandpass",
             "freqHz": 2200,
-            "q": 1.0
+            "q": 1
           }
         },
         {
@@ -331,7 +351,7 @@
       "layers": [
         {
           "src": "noise-pink",
-          "gain01": 1.0,
+          "gain01": 1,
           "filter": {
             "type": "bandpass",
             "freqHz": 1200,
@@ -341,7 +361,7 @@
         },
         {
           "src": "noise-pink",
-          "gain01": 1.0,
+          "gain01": 1,
           "filter": {
             "type": "bandpass",
             "freqHz": 1100,
@@ -371,110 +391,129 @@
     },
     {
       "id": "car-engine",
+      "revision": 4,
+      "sample": true,
+      "bus": "engine",
+      "layers": [
+        {
+          "src": "osc-saw",
+          "freqHz": 54,
+          "gain01": 0.92,
+          "drive": 0.85,
+          "filter": {
+            "type": "lowpass",
+            "freqHz": 680,
+            "q": 1.2
+          }
+        },
+        {
+          "src": "osc-saw",
+          "freqHz": 81,
+          "gain01": 0.92,
+          "detuneCents": -8,
+          "drive": 0.85,
+          "filter": {
+            "type": "lowpass",
+            "freqHz": 2100,
+            "q": 1.35
+          }
+        },
+        {
+          "src": "osc-saw",
+          "freqHz": 108,
+          "gain01": 0.98,
+          "detuneCents": 7,
+          "drive": 0.75,
+          "filter": {
+            "type": "bandpass",
+            "freqHz": 1150,
+            "q": 0.75
+          }
+        }
+      ],
+      "amMod": {
+        "rateHz": 12.5,
+        "depth01": 0.14
+      }
+    },
+    {
+      "id": "car-road",
       "revision": 2,
       "sample": true,
       "bus": "engine",
       "layers": [
         {
-          "src": "osc-saw",
-          "freqHz": 90,
-          "gain01": 0.28,
+          "src": "noise-brown",
+          "gain01": 0.42,
           "filter": {
             "type": "lowpass",
-            "freqHz": 700,
+            "freqHz": 260,
             "q": 0.7
           }
         },
-        {
-          "src": "osc-square",
-          "freqHz": 45,
-          "gain01": 0.12,
-          "filter": {
-            "type": "lowpass",
-            "freqHz": 400,
-            "q": 0.7
-          }
-        },
-        {
-          "src": "osc-saw",
-          "freqHz": 270,
-          "gain01": 0.3,
-          "filter": {
-            "type": "bandpass",
-            "freqHz": 1100,
-            "q": 1.4
-          }
-        }
-      ]
-    },
-    {
-      "id": "car-road",
-      "revision": 1,
-      "sample": true,
-      "bus": "engine",
-      "layers": [
         {
           "src": "noise-pink",
-          "gain01": 0.5,
+          "gain01": 0.32,
           "filter": {
-            "type": "lowpass",
-            "freqHz": 600,
-            "q": 0.7
+            "type": "bandpass",
+            "freqHz": 520,
+            "q": 0.8
           }
         }
       ]
     },
     {
       "id": "tyre-hum",
-      "revision": 2,
+      "revision": 3,
       "sample": true,
       "bus": "engine",
       "layers": [
         {
           "src": "noise-pink",
-          "gain01": 0.35,
+          "gain01": 0.32,
           "filter": {
             "type": "bandpass",
-            "freqHz": 650,
-            "q": 0.9
+            "freqHz": 620,
+            "q": 0.85
           }
         }
       ]
     },
     {
       "id": "handbrake-ratchet",
-      "revision": 1,
+      "revision": 2,
       "sample": true,
       "bus": "engine",
       "layers": [
         {
-          "src": "osc-square",
-          "freqHz": 1900,
-          "gain01": 0.12,
+          "src": "osc-tri",
+          "freqHz": 1450,
+          "gain01": 0.11,
+          "drive": 0.35,
           "filter": {
             "type": "bandpass",
-            "freqHz": 2200,
-            "q": 3
+            "freqHz": 1800,
+            "q": 2.8
           }
         },
         {
-          "src": "noise-white",
-          "gain01": 0.3,
+          "src": "noise-pink",
+          "gain01": 0.32,
           "filter": {
-            "type": "highpass",
-            "freqHz": 3000,
-            "q": 0.7
+            "type": "bandpass",
+            "freqHz": 2600,
+            "q": 1.6
           },
-          "decaySec": 0.02
+          "decaySec": 0.025
         }
       ],
       "amMod": {
-        "rateHz": 38,
-        "depth01": 0.9
+        "rateHz": 34,
+        "depth01": 0.78
       },
       "envelope": {
         "attackSec": 0.002,
-        "holdSec": 0.09,
+        "holdSec": 0.075,
         "releaseSec": 0.04
       }
     },
@@ -559,25 +598,40 @@
     },
     {
       "id": "indicator-tick",
-      "revision": 1,
+      "revision": 2,
       "sample": true,
       "bus": "ui",
       "layers": [
         {
-          "src": "osc-square",
-          "freqHz": 1400,
-          "gain01": 0.2,
+          "src": "osc-tri",
+          "freqHz": 1180,
+          "gain01": 0.16,
           "filter": {
             "type": "bandpass",
-            "freqHz": 1400,
-            "q": 4
+            "freqHz": 1350,
+            "q": 3.2
+          },
+          "filterEnv": {
+            "startHz": 2400,
+            "endHz": 950,
+            "sec": 0.018
           }
+        },
+        {
+          "src": "noise-pink",
+          "gain01": 0.14,
+          "filter": {
+            "type": "bandpass",
+            "freqHz": 2800,
+            "q": 2.2
+          },
+          "decaySec": 0.006
         }
       ],
       "envelope": {
         "attackSec": 0.001,
-        "holdSec": 0.004,
-        "releaseSec": 0.02
+        "holdSec": 0.003,
+        "releaseSec": 0.022
       }
     },
     {
@@ -612,60 +666,70 @@
     },
     {
       "id": "crowd-murmur",
+      "revision": 3,
+      "sample": true,
+      "bus": "ambience",
+      "layers": [
+        {
+          "src": "noise-pink",
+          "gain01": 0.48,
+          "filter": {
+            "type": "bandpass",
+            "freqHz": 620,
+            "q": 1.1
+          }
+        },
+        {
+          "src": "noise-pink",
+          "gain01": 0.28,
+          "filter": {
+            "type": "bandpass",
+            "freqHz": 1550,
+            "q": 1.8
+          }
+        }
+      ],
+      "amMod": {
+        "rateHz": 2.1,
+        "depth01": 0.15
+      }
+    },
+    {
+      "id": "gull-cry",
       "revision": 2,
       "sample": true,
       "bus": "ambience",
       "layers": [
         {
-          "src": "noise-pink",
-          "gain01": 0.5,
+          "src": "osc-tri",
+          "freqHz": 1680,
+          "gain01": 0.22,
+          "fm": {
+            "ratio": 1.9,
+            "indexHz": 260,
+            "decaySec": 0.22
+          },
           "filter": {
             "type": "bandpass",
-            "freqHz": 700,
-            "q": 1.2
-          }
-        },
-        {
-          "src": "noise-pink",
-          "gain01": 0.35,
-          "filter": {
-            "type": "bandpass",
-            "freqHz": 1800,
-            "q": 2
-          }
-        }
-      ],
-      "amMod": {
-        "rateHz": 4,
-        "depth01": 0.3
-      }
-    },
-    {
-      "id": "gull-cry",
-      "revision": 1,
-      "sample": true,
-      "bus": "ambience",
-      "layers": [
-        {
-          "src": "osc-saw",
-          "freqHz": 1800,
-          "gain01": 0.25,
-          "filter": {
-            "type": "bandpass",
-            "freqHz": 2200,
-            "q": 3
+            "freqHz": 1900,
+            "q": 2.6
+          },
+          "filterEnv": {
+            "startHz": 2400,
+            "endHz": 1500,
+            "sec": 0.32
           }
         }
       ],
       "envelope": {
-        "attackSec": 0.02,
-        "holdSec": 0.1,
-        "releaseSec": 0.3
+        "attackSec": 0.025,
+        "holdSec": 0.09,
+        "releaseSec": 0.34
       },
       "pitchGlide": {
-        "fromRatio": 1.3,
-        "toRatio": 0.8,
-        "sec": 0.4
+        "fromRatio": 1.26,
+        "toRatio": 0.82,
+        "sec": 0.38
       },
       "randomise": {
         "pitchCents": 300,
@@ -704,35 +768,53 @@
     },
     {
       "id": "ferry-horn",
-      "revision": 1,
+      "revision": 2,
       "sample": true,
       "bus": "ambience",
       "layers": [
         {
           "src": "osc-saw",
-          "freqHz": 155,
-          "gain01": 0.3,
+          "freqHz": 146.8,
+          "gain01": 0.32,
+          "drive": 0.55,
           "filter": {
             "type": "lowpass",
-            "freqHz": 1200,
-            "q": 0.7
+            "freqHz": 480,
+            "q": 1.2
+          },
+          "filterEnv": {
+            "startHz": 860,
+            "endHz": 400,
+            "sec": 0.35
           }
         },
         {
           "src": "osc-saw",
-          "freqHz": 196,
-          "gain01": 0.25,
+          "freqHz": 185,
+          "gain01": 0.26,
+          "detuneCents": 6,
+          "drive": 0.45,
           "filter": {
             "type": "lowpass",
-            "freqHz": 1200,
-            "q": 0.7
+            "freqHz": 540,
+            "q": 1.1
           }
+        },
+        {
+          "src": "noise-pink",
+          "gain01": 0.14,
+          "filter": {
+            "type": "bandpass",
+            "freqHz": 420,
+            "q": 1.3
+          },
+          "decaySec": 0.3
         }
       ],
       "envelope": {
-        "attackSec": 0.15,
-        "holdSec": 1.5,
-        "releaseSec": 0.6
+        "attackSec": 0.14,
+        "holdSec": 1.45,
+        "releaseSec": 0.85
       }
     },
     {
@@ -756,188 +838,256 @@
           "filter": {
             "type": "bandpass",
             "freqHz": 600,
-            "q": 1.0
+            "q": 1
           }
         }
       ],
       "envelope": {
         "attackSec": 0.3,
         "holdSec": 1.5,
-        "releaseSec": 2.0
+        "releaseSec": 2
       }
     },
     {
       "id": "strings-pad",
-      "revision": 1,
+      "revision": 2,
       "sample": true,
       "bus": "event",
       "layers": [
         {
           "src": "osc-saw",
           "freqHz": 220,
-          "gain01": 0.2,
-          "detuneCents": -6,
+          "gain01": 0.18,
+          "detuneCents": -7,
+          "drive": 0.15,
           "filter": {
             "type": "lowpass",
-            "freqHz": 1200,
-            "q": 0.7
+            "freqHz": 980,
+            "q": 0.8
           }
         },
         {
           "src": "osc-saw",
           "freqHz": 330,
-          "gain01": 0.15,
-          "detuneCents": 6,
+          "gain01": 0.14,
+          "detuneCents": 7,
+          "drive": 0.15,
           "filter": {
             "type": "lowpass",
-            "freqHz": 1200,
-            "q": 0.7
+            "freqHz": 980,
+            "q": 0.8
           }
         }
       ],
       "amMod": {
-        "rateHz": 5,
-        "depth01": 0.1
+        "rateHz": 4.2,
+        "depth01": 0.08
       }
     },
     {
       "id": "ui-lock-tick",
-      "revision": 2,
-      "sample": true,
-      "bus": "ui",
-      "layers": [
-        {
-          "src": "osc-tri",
-          "freqHz": 660,
-          "gain01": 0.15,
-          "filter": {
-            "type": "lowpass",
-            "freqHz": 1600,
-            "q": 0.7
-          }
-        }
-      ],
-      "envelope": {
-        "attackSec": 0.003,
-        "holdSec": 0.004,
-        "releaseSec": 0.025
-      }
-    },
-    {
-      "id": "ui-lock-clunk",
       "revision": 3,
       "sample": true,
       "bus": "ui",
       "layers": [
         {
+          "src": "osc-tri",
+          "freqHz": 587.33,
+          "gain01": 0.15,
+          "fm": {
+            "ratio": 3,
+            "indexHz": 110,
+            "decaySec": 0.015
+          },
+          "filter": {
+            "type": "lowpass",
+            "freqHz": 1800,
+            "q": 0.9
+          },
+          "filterEnv": {
+            "startHz": 2800,
+            "endHz": 900,
+            "sec": 0.025
+          }
+        }
+      ],
+      "envelope": {
+        "attackSec": 0.002,
+        "holdSec": 0.003,
+        "releaseSec": 0.035
+      }
+    },
+    {
+      "id": "ui-lock-clunk",
+      "revision": 4,
+      "sample": true,
+      "bus": "ui",
+      "layers": [
+        {
           "src": "osc-sine",
-          "freqHz": 140,
-          "gain01": 0.5
+          "freqHz": 165,
+          "gain01": 0.42,
+          "drive": 0.2
         },
         {
           "src": "noise-brown",
-          "gain01": 0.4,
+          "gain01": 0.34,
           "filter": {
             "type": "lowpass",
-            "freqHz": 300,
-            "q": 0.7
+            "freqHz": 320,
+            "q": 0.9
+          },
+          "filterEnv": {
+            "startHz": 900,
+            "endHz": 200,
+            "sec": 0.06
           }
         },
         {
           "src": "osc-sine",
-          "freqHz": 1120,
-          "gain01": 0.08,
+          "freqHz": 988,
+          "gain01": 0.07,
+          "fm": {
+            "ratio": 2,
+            "indexHz": 90,
+            "decaySec": 0.02
+          },
           "decaySec": 0.05
         }
       ],
       "envelope": {
         "attackSec": 0.002,
-        "holdSec": 0.02,
-        "releaseSec": 0.12
+        "holdSec": 0.015,
+        "releaseSec": 0.14
       }
     },
     {
       "id": "ui-sting",
-      "revision": 1,
+      "revision": 2,
       "sample": true,
       "bus": "ui",
       "layers": [
         {
-          "src": "osc-tri",
-          "freqHz": 660,
-          "gain01": 0.3
+          "src": "osc-sine",
+          "freqHz": 523.25,
+          "gain01": 0.26,
+          "fm": {
+            "ratio": 2,
+            "indexHz": 140,
+            "decaySec": 0.07
+          },
+          "filter": {
+            "type": "lowpass",
+            "freqHz": 2800,
+            "q": 0.8
+          },
+          "filterEnv": {
+            "startHz": 3600,
+            "endHz": 1200,
+            "sec": 0.18
+          }
         }
       ],
       "envelope": {
-        "attackSec": 0.005,
-        "holdSec": 0.05,
-        "releaseSec": 0.25
+        "attackSec": 0.004,
+        "holdSec": 0.03,
+        "releaseSec": 0.32
       }
     },
     {
       "id": "chime-major",
-      "revision": 1,
+      "revision": 2,
       "sample": true,
       "bus": "ui",
       "layers": [
         {
           "src": "osc-sine",
-          "freqHz": 1046.5,
-          "gain01": 0.25
+          "freqHz": 523.25,
+          "gain01": 0.24,
+          "fm": {
+            "ratio": 2.756,
+            "indexHz": 90,
+            "decaySec": 0.18
+          }
         },
         {
           "src": "osc-sine",
-          "freqHz": 1318.5,
-          "gain01": 0.2
+          "freqHz": 659.25,
+          "gain01": 0.2,
+          "fm": {
+            "ratio": 2.756,
+            "indexHz": 75,
+            "decaySec": 0.16
+          }
         }
       ],
       "envelope": {
         "attackSec": 0.005,
-        "holdSec": 0.1,
-        "releaseSec": 1.2
+        "holdSec": 0.06,
+        "releaseSec": 1.45
       }
     },
     {
       "id": "banner-flip",
-      "revision": 1,
+      "revision": 2,
       "sample": true,
       "bus": "ui",
       "layers": [
         {
-          "src": "noise-white",
-          "gain01": 0.2,
+          "src": "noise-pink",
+          "gain01": 0.18,
           "filter": {
             "type": "bandpass",
-            "freqHz": 3000,
-            "q": 2
+            "freqHz": 1800,
+            "q": 1.4
+          },
+          "filterEnv": {
+            "startHz": 2600,
+            "endHz": 950,
+            "sec": 0.045
           }
+        },
+        {
+          "src": "osc-tri",
+          "freqHz": 420,
+          "gain01": 0.07,
+          "decaySec": 0.015
         }
       ],
       "envelope": {
-        "attackSec": 0.001,
-        "holdSec": 0.01,
-        "releaseSec": 0.04
+        "attackSec": 0.002,
+        "holdSec": 0.008,
+        "releaseSec": 0.055
       }
     },
     {
       "id": "dawn-chorus",
-      "revision": 1,
+      "revision": 2,
       "sample": true,
       "bus": "ambience",
       "layers": [
         {
-          "src": "noise-white",
-          "gain01": 0.2,
+          "src": "noise-pink",
+          "gain01": 0.16,
           "filter": {
             "type": "bandpass",
-            "freqHz": 3500,
-            "q": 4
+            "freqHz": 3200,
+            "q": 3.2
+          }
+        },
+        {
+          "src": "osc-sine",
+          "freqHz": 2950,
+          "gain01": 0.04,
+          "fm": {
+            "ratio": 2.5,
+            "indexHz": 180
           }
         }
       ],
       "amMod": {
-        "rateHz": 9,
-        "depth01": 0.8
+        "rateHz": 5.5,
+        "depth01": 0.45
       }
     },
     {
@@ -980,139 +1130,165 @@
     },
     {
       "id": "hover-roar",
-      "revision": 2,
-      "sample": true,
-      "bus": "engine",
-      "layers": [
-        {
-          "src": "noise-brown",
-          "gain01": 0.85,
-          "filter": {
-            "type": "lowpass",
-            "freqHz": 150,
-            "q": 0.7
-          }
-        },
-        {
-          "src": "noise-pink",
-          "gain01": 0.22,
-          "filter": {
-            "type": "bandpass",
-            "freqHz": 800,
-            "q": 0.7
-          }
-        }
-      ],
-      "amMod": {
-        "rateHz": 7,
-        "depth01": 0.12
-      }
-    },
-    {
-      "id": "nozzle-whine",
-      "revision": 2,
-      "sample": true,
-      "bus": "engine",
-      "layers": [
-        {
-          "src": "osc-saw",
-          "freqHz": 620,
-          "gain01": 0.18,
-          "filter": {
-            "type": "bandpass",
-            "freqHz": 1250,
-            "q": 3
-          }
-        },
-        {
-          "src": "osc-tri",
-          "freqHz": 1240,
-          "gain01": 0.12
-        }
-      ]
-    },
-    {
-      "id": "boost-thump",
       "revision": 3,
       "sample": true,
       "bus": "engine",
       "layers": [
         {
-          "src": "osc-sine",
-          "freqHz": 48,
-          "gain01": 0.65
-        },
-        {
           "src": "noise-brown",
-          "gain01": 0.6,
+          "gain01": 0.88,
+          "drive": 0.4,
           "filter": {
             "type": "lowpass",
-            "freqHz": 220,
-            "q": 0.7
+            "freqHz": 165,
+            "q": 0.85
           }
         },
         {
-          "src": "noise-white",
-          "gain01": 0.6,
+          "src": "noise-pink",
+          "gain01": 0.2,
           "filter": {
             "type": "bandpass",
-            "freqHz": 1400,
+            "freqHz": 520,
             "q": 0.8
+          }
+        }
+      ],
+      "amMod": {
+        "rateHz": 5.8,
+        "depth01": 0.14
+      }
+    },
+    {
+      "id": "nozzle-whine",
+      "revision": 3,
+      "sample": true,
+      "bus": "engine",
+      "layers": [
+        {
+          "src": "osc-tri",
+          "freqHz": 360,
+          "gain01": 0.14,
+          "drive": 0.2,
+          "filter": {
+            "type": "bandpass",
+            "freqHz": 780,
+            "q": 2.2
+          }
+        },
+        {
+          "src": "osc-sine",
+          "freqHz": 1080,
+          "gain01": 0.09,
+          "filter": {
+            "type": "bandpass",
+            "freqHz": 1120,
+            "q": 2.4
+          }
+        }
+      ]
+    },
+    {
+      "id": "boost-thump",
+      "revision": 5,
+      "sample": true,
+      "bus": "engine",
+      "layers": [
+        {
+          "src": "osc-sine",
+          "freqHz": 44,
+          "gain01": 0.95,
+          "drive": 0.85
+        },
+        {
+          "src": "noise-brown",
+          "gain01": 0.88,
+          "drive": 0.65,
+          "filter": {
+            "type": "lowpass",
+            "freqHz": 240,
+            "q": 1
           },
-          "decaySec": 0.09
+          "filterEnv": {
+            "startHz": 780,
+            "endHz": 95,
+            "sec": 0.42
+          }
+        },
+        {
+          "src": "noise-pink",
+          "gain01": 0.48,
+          "filter": {
+            "type": "bandpass",
+            "freqHz": 1150,
+            "q": 0.85
+          },
+          "filterEnv": {
+            "startHz": 2400,
+            "endHz": 480,
+            "sec": 0.16
+          },
+          "decaySec": 0.14
         }
       ],
       "envelope": {
-        "attackSec": 0.004,
+        "attackSec": 0.003,
         "holdSec": 0.06,
-        "releaseSec": 0.55
+        "releaseSec": 0.72
       },
       "pitchGlide": {
-        "fromRatio": 2,
-        "toRatio": 0.7,
-        "sec": 0.3
+        "fromRatio": 2.1,
+        "toRatio": 0.58,
+        "sec": 0.36
       }
     },
     {
       "id": "gear-clunk",
-      "revision": 2,
+      "revision": 3,
       "sample": true,
       "bus": "engine",
       "layers": [
         {
           "src": "noise-brown",
-          "gain01": 0.7,
+          "gain01": 0.72,
+          "drive": 0.35,
           "filter": {
             "type": "bandpass",
-            "freqHz": 320,
-            "q": 1.2
+            "freqHz": 260,
+            "q": 1.4
+          },
+          "filterEnv": {
+            "startHz": 650,
+            "endHz": 180,
+            "sec": 0.1
           }
         },
         {
-          "src": "osc-square",
-          "freqHz": 85,
-          "gain01": 0.15,
+          "src": "osc-tri",
+          "freqHz": 95,
+          "gain01": 0.22,
+          "drive": 0.4,
           "filter": {
             "type": "lowpass",
-            "freqHz": 300,
-            "q": 0.7
+            "freqHz": 280,
+            "q": 0.8
           }
         },
         {
-          "src": "noise-white",
-          "gain01": 0.5,
+          "src": "noise-pink",
+          "gain01": 0.42,
           "filter": {
             "type": "bandpass",
-            "freqHz": 1800,
-            "q": 2
+            "freqHz": 1650,
+            "q": 1.8
           },
-          "decaySec": 0.04
+          "decaySec": 0.035
         }
       ],
       "envelope": {
         "attackSec": 0.002,
-        "holdSec": 0.03,
-        "releaseSec": 0.16
+        "holdSec": 0.025,
+        "releaseSec": 0.18
       },
       "randomise": {
         "pitchCents": 60,
@@ -1121,48 +1297,55 @@
     },
     {
       "id": "touchdown-chirp",
-      "revision": 2,
+      "revision": 3,
       "sample": true,
       "bus": "engine",
       "layers": [
         {
-          "src": "noise-white",
-          "gain01": 0.3,
+          "src": "noise-pink",
+          "gain01": 0.34,
           "filter": {
             "type": "bandpass",
-            "freqHz": 2200,
-            "q": 3
+            "freqHz": 2100,
+            "q": 2.8
+          },
+          "filterEnv": {
+            "startHz": 2800,
+            "endHz": 1400,
+            "sec": 0.14
           }
         },
         {
-          "src": "osc-saw",
-          "gain01": 0.12,
-          "freqHz": 900,
+          "src": "osc-tri",
+          "freqHz": 860,
+          "gain01": 0.11,
+          "drive": 0.35,
           "filter": {
             "type": "bandpass",
-            "freqHz": 1800,
-            "q": 2
+            "freqHz": 1600,
+            "q": 2.2
           }
         },
         {
           "src": "noise-brown",
-          "gain01": 0.5,
+          "gain01": 0.55,
+          "drive": 0.3,
           "filter": {
             "type": "lowpass",
-            "freqHz": 200,
-            "q": 0.7
+            "freqHz": 210,
+            "q": 0.8
           }
         }
       ],
       "envelope": {
-        "attackSec": 0.004,
-        "holdSec": 0.06,
-        "releaseSec": 0.18
+        "attackSec": 0.003,
+        "holdSec": 0.045,
+        "releaseSec": 0.2
       },
       "pitchGlide": {
-        "fromRatio": 1.4,
-        "toRatio": 0.7,
-        "sec": 0.2
+        "fromRatio": 1.35,
+        "toRatio": 0.72,
+        "sec": 0.18
       },
       "randomise": {
         "pitchCents": 80,
@@ -1171,75 +1354,89 @@
     },
     {
       "id": "touchdown-thump",
-      "revision": 2,
+      "revision": 3,
       "sample": true,
       "bus": "engine",
       "layers": [
         {
           "src": "noise-brown",
-          "gain01": 1.0,
+          "gain01": 1,
+          "drive": 0.45,
           "filter": {
             "type": "lowpass",
-            "freqHz": 180,
-            "q": 0.7
+            "freqHz": 190,
+            "q": 0.85
+          },
+          "filterEnv": {
+            "startHz": 520,
+            "endHz": 130,
+            "sec": 0.22
           }
         },
         {
           "src": "osc-sine",
-          "freqHz": 58,
-          "gain01": 0.8
+          "freqHz": 56,
+          "gain01": 0.85,
+          "drive": 0.35
         },
         {
-          "src": "noise-white",
-          "gain01": 0.9,
+          "src": "noise-pink",
+          "gain01": 0.82,
           "filter": {
             "type": "bandpass",
-            "freqHz": 900,
+            "freqHz": 950,
             "q": 1
           },
-          "decaySec": 0.12
+          "decaySec": 0.11
         }
       ],
       "envelope": {
-        "attackSec": 0.006,
-        "holdSec": 0.05,
-        "releaseSec": 0.4
+        "attackSec": 0.005,
+        "holdSec": 0.045,
+        "releaseSec": 0.44
       },
       "pitchGlide": {
-        "fromRatio": 1.3,
-        "toRatio": 0.8,
-        "sec": 0.25
+        "fromRatio": 1.35,
+        "toRatio": 0.78,
+        "sec": 0.24
       }
     },
     {
       "id": "liftoff-clunk",
-      "revision": 2,
+      "revision": 3,
       "sample": true,
       "bus": "engine",
       "layers": [
         {
           "src": "noise-brown",
-          "gain01": 0.6,
+          "gain01": 0.62,
+          "drive": 0.3,
           "filter": {
             "type": "bandpass",
-            "freqHz": 400,
+            "freqHz": 340,
             "q": 1.4
+          },
+          "filterEnv": {
+            "startHz": 700,
+            "endHz": 220,
+            "sec": 0.09
           }
         },
         {
           "src": "osc-tri",
-          "freqHz": 120,
-          "gain01": 0.15
+          "freqHz": 118,
+          "gain01": 0.18,
+          "drive": 0.25
         },
         {
-          "src": "noise-white",
-          "gain01": 0.35,
+          "src": "noise-pink",
+          "gain01": 0.32,
           "filter": {
             "type": "bandpass",
             "freqHz": 1500,
             "q": 1.5
           },
-          "decaySec": 0.04
+          "decaySec": 0.035
         }
       ],
       "envelope": {
@@ -1255,36 +1452,37 @@
     },
     {
       "id": "car-starter",
-      "revision": 2,
+      "revision": 3,
       "sample": true,
       "bus": "engine",
       "layers": [
         {
-          "src": "osc-square",
-          "freqHz": 26,
-          "gain01": 0.25,
+          "src": "osc-saw",
+          "freqHz": 28,
+          "gain01": 0.95,
+          "drive": 0.4,
           "filter": {
             "type": "lowpass",
-            "freqHz": 500,
-            "q": 0.7
+            "freqHz": 460,
+            "q": 0.9
           }
         },
         {
           "src": "noise-pink",
-          "gain01": 0.35,
+          "gain01": 0.34,
           "filter": {
             "type": "bandpass",
-            "freqHz": 900,
+            "freqHz": 820,
             "q": 1.5
           }
         },
         {
           "src": "noise-white",
-          "gain01": 0.15,
+          "gain01": 0.12,
           "filter": {
             "type": "bandpass",
-            "freqHz": 2200,
-            "q": 1.5
+            "freqHz": 2100,
+            "q": 1.6
           }
         }
       ],
@@ -1294,8 +1492,8 @@
         "releaseSec": 0.15
       },
       "amMod": {
-        "rateHz": 11,
-        "depth01": 0.6
+        "rateHz": 9.5,
+        "depth01": 0.55
       }
     },
     {
@@ -1358,119 +1556,135 @@
     },
     {
       "id": "bass-pluck",
-      "revision": 1,
-      "sample": true,
-      "bus": "event",
-      "layers": [
-        {
-          "src": "osc-tri",
-          "gain01": 0.3,
-          "freqHz": 110
-        },
-        {
-          "src": "osc-saw",
-          "gain01": 0.35,
-          "freqHz": 110,
-          "filter": {
-            "type": "lowpass",
-            "freqHz": 1400,
-            "q": 1
-          }
-        },
-        {
-          "src": "noise-white",
-          "gain01": 0.15,
-          "filter": {
-            "type": "bandpass",
-            "freqHz": 1500,
-            "q": 2
-          },
-          "decaySec": 0.02
-        }
-      ],
-      "envelope": {
-        "attackSec": 0.004,
-        "holdSec": 0.06,
-        "releaseSec": 0.28
-      }
-    },
-    {
-      "id": "kick",
       "revision": 2,
       "sample": true,
       "bus": "event",
       "layers": [
         {
+          "src": "osc-tri",
+          "freqHz": 110,
+          "gain01": 0.34,
+          "drive": 0.3
+        },
+        {
+          "src": "osc-saw",
+          "freqHz": 110,
+          "gain01": 0.32,
+          "drive": 0.35,
+          "filter": {
+            "type": "lowpass",
+            "freqHz": 1200,
+            "q": 1.1
+          },
+          "filterEnv": {
+            "startHz": 1800,
+            "endHz": 320,
+            "sec": 0.18
+          }
+        },
+        {
+          "src": "noise-pink",
+          "gain01": 0.12,
+          "filter": {
+            "type": "bandpass",
+            "freqHz": 1400,
+            "q": 1.8
+          },
+          "decaySec": 0.018
+        }
+      ],
+      "envelope": {
+        "attackSec": 0.003,
+        "holdSec": 0.04,
+        "releaseSec": 0.32
+      }
+    },
+    {
+      "id": "kick",
+      "revision": 3,
+      "sample": true,
+      "bus": "event",
+      "layers": [
+        {
           "src": "osc-sine",
-          "freqHz": 52,
-          "gain01": 0.4
+          "freqHz": 50,
+          "gain01": 0.48,
+          "drive": 0.35
         },
         {
           "src": "noise-brown",
           "gain01": 0.25,
           "filter": {
             "type": "lowpass",
-            "freqHz": 160,
-            "q": 0.7
+            "freqHz": 150,
+            "q": 0.8
           }
         },
         {
           "src": "noise-pink",
-          "gain01": 0.9,
+          "gain01": 0.72,
           "filter": {
             "type": "bandpass",
-            "freqHz": 900,
-            "q": 1
+            "freqHz": 800,
+            "q": 1.1
           },
-          "decaySec": 0.05
+          "decaySec": 0.04
         },
         {
           "src": "noise-white",
-          "gain01": 0.45,
+          "gain01": 0.35,
           "filter": {
             "type": "bandpass",
-            "freqHz": 2800,
-            "q": 0.8
+            "freqHz": 2400,
+            "q": 0.9
           },
-          "decaySec": 0.012
+          "decaySec": 0.01
         }
       ],
       "envelope": {
         "attackSec": 0.002,
-        "holdSec": 0.02,
-        "releaseSec": 0.2
+        "holdSec": 0.018,
+        "releaseSec": 0.24
       },
       "pitchGlide": {
-        "fromRatio": 2.6,
-        "toRatio": 1,
-        "sec": 0.06
+        "fromRatio": 2.7,
+        "toRatio": 0.95,
+        "sec": 0.055
       }
     },
     {
       "id": "snare",
-      "revision": 1,
+      "revision": 2,
       "sample": true,
       "bus": "event",
       "layers": [
         {
-          "src": "noise-white",
-          "gain01": 0.45,
+          "src": "noise-pink",
+          "gain01": 0.48,
+          "drive": 0.25,
           "filter": {
             "type": "bandpass",
-            "freqHz": 1900,
-            "q": 0.9
+            "freqHz": 1750,
+            "q": 0.85
+          },
+          "filterEnv": {
+            "startHz": 2800,
+            "endHz": 1100,
+            "sec": 0.11
           }
         },
         {
           "src": "osc-tri",
-          "gain01": 0.25,
-          "freqHz": 185
+          "freqHz": 185,
+          "gain01": 0.26,
+          "drive": 0.2,
+          "decaySec": 0.06
         }
       ],
       "envelope": {
         "attackSec": 0.002,
-        "holdSec": 0.01,
-        "releaseSec": 0.13
+        "holdSec": 0.008,
+        "releaseSec": 0.15
       },
       "randomise": {
         "pitchCents": 30,
@@ -1505,25 +1719,25 @@
     },
     {
       "id": "market-clink",
-      "revision": 1,
+      "revision": 2,
       "sample": true,
       "bus": "ambience",
       "layers": [
         {
           "src": "osc-sine",
-          "gain01": 0.22,
-          "freqHz": 2400
-        },
-        {
-          "src": "osc-sine",
-          "gain01": 0.14,
-          "freqHz": 3710
+          "freqHz": 2350,
+          "gain01": 0.2,
+          "fm": {
+            "ratio": 2.61,
+            "indexHz": 220,
+            "decaySec": 0.06
+          }
         }
       ],
       "envelope": {
         "attackSec": 0.001,
-        "holdSec": 0.004,
-        "releaseSec": 0.25
+        "holdSec": 0.003,
+        "releaseSec": 0.28
       },
       "randomise": {
         "pitchCents": 120,
@@ -1716,32 +1930,41 @@
     },
     {
       "id": "bell-hour",
-      "revision": 1,
+      "revision": 2,
       "sample": true,
       "bus": "ambience",
       "layers": [
         {
           "src": "osc-sine",
-          "freqHz": 440,
-          "gain01": 0.35
+          "freqHz": 293.66,
+          "gain01": 0.36,
+          "fm": {
+            "ratio": 2.41,
+            "indexHz": 360,
+            "decaySec": 0.55
+          }
         },
         {
           "src": "osc-sine",
-          "freqHz": 880,
-          "gain01": 0.22,
-          "decaySec": 0.9
+          "freqHz": 587.33,
+          "gain01": 0.18,
+          "decaySec": 1.1
         },
         {
-          "src": "osc-sine",
-          "freqHz": 1056,
-          "gain01": 0.14,
-          "decaySec": 0.45
+          "src": "noise-pink",
+          "gain01": 0.16,
+          "filter": {
+            "type": "bandpass",
+            "freqHz": 2400,
+            "q": 2
+          },
+          "decaySec": 0.035
         }
       ],
       "envelope": {
-        "attackSec": 0.004,
-        "holdSec": 0.04,
-        "releaseSec": 2
+        "attackSec": 0.003,
+        "holdSec": 0.05,
+        "releaseSec": 2.6
       }
     },
     {
@@ -1808,72 +2031,260 @@
     },
     {
       "id": "traffic-car",
-      "revision": 1,
+      "revision": 2,
       "sample": true,
       "bus": "ambience",
       "layers": [
         {
           "src": "noise-pink",
-          "gain01": 0.45,
+          "gain01": 0.42,
           "filter": {
             "type": "bandpass",
-            "freqHz": 550,
-            "q": 0.9
+            "freqHz": 480,
+            "q": 0.85
           }
         }
       ]
     },
     {
       "id": "traffic-bus",
-      "revision": 1,
+      "revision": 2,
       "sample": true,
       "bus": "ambience",
       "layers": [
         {
           "src": "osc-saw",
           "freqHz": 72,
-          "gain01": 0.34,
+          "gain01": 0.32,
+          "drive": 0.45,
           "filter": {
             "type": "lowpass",
-            "freqHz": 260,
-            "q": 0.8
+            "freqHz": 220,
+            "q": 0.9
           }
         }
       ]
     },
     {
       "id": "traffic-ferry",
-      "revision": 1,
+      "revision": 2,
       "sample": true,
       "bus": "ambience",
       "layers": [
         {
-          "src": "noise-pink",
-          "gain01": 0.5,
+          "src": "noise-brown",
+          "gain01": 0.48,
           "filter": {
             "type": "lowpass",
-            "freqHz": 450,
-            "q": 0.7
+            "freqHz": 340,
+            "q": 0.8
           }
         }
       ]
     },
     {
       "id": "traffic-plane",
+      "revision": 2,
+      "sample": true,
+      "bus": "ambience",
+      "layers": [
+        {
+          "src": "noise-pink",
+          "gain01": 0.62,
+          "drive": 0.2,
+          "filter": {
+            "type": "bandpass",
+            "freqHz": 390,
+            "q": 0.7
+          }
+        }
+      ]
+    },
+    {
+      "id": "weather-rain-light",
       "revision": 1,
       "sample": true,
       "bus": "ambience",
       "layers": [
         {
           "src": "noise-pink",
-          "gain01": 0.65,
+          "gain01": 0.34,
           "filter": {
             "type": "bandpass",
-            "freqHz": 420,
+            "freqHz": 2600,
+            "q": 0.55
+          }
+        },
+        {
+          "src": "noise-white",
+          "gain01": 0.12,
+          "filter": {
+            "type": "highpass",
+            "freqHz": 4800,
             "q": 0.7
           }
         }
       ]
+    },
+    {
+      "id": "weather-rain-heavy",
+      "revision": 1,
+      "sample": true,
+      "bus": "ambience",
+      "layers": [
+        {
+          "src": "noise-brown",
+          "gain01": 0.42,
+          "filter": {
+            "type": "lowpass",
+            "freqHz": 420,
+            "q": 0.7
+          }
+        },
+        {
+          "src": "noise-pink",
+          "gain01": 0.46,
+          "filter": {
+            "type": "bandpass",
+            "freqHz": 1850,
+            "q": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "weather-wind-gust",
+      "revision": 1,
+      "sample": true,
+      "bus": "wind",
+      "layers": [
+        {
+          "src": "noise-pink",
+          "gain01": 0.45,
+          "filter": {
+            "type": "bandpass",
+            "freqHz": 380,
+            "q": 1.4
+          }
+        },
+        {
+          "src": "noise-brown",
+          "gain01": 0.38,
+          "filter": {
+            "type": "lowpass",
+            "freqHz": 180,
+            "q": 0.8
+          }
+        }
+      ]
+    },
+    {
+      "id": "weather-thunder",
+      "revision": 1,
+      "sample": true,
+      "bus": "ambience",
+      "layers": [
+        {
+          "src": "noise-brown",
+          "gain01": 0.9,
+          "drive": 0.55,
+          "filter": {
+            "type": "lowpass",
+            "freqHz": 220,
+            "q": 0.85
+          },
+          "filterEnv": {
+            "startHz": 950,
+            "endHz": 95,
+            "sec": 2.2
+          }
+        },
+        {
+          "src": "noise-pink",
+          "gain01": 0.55,
+          "drive": 0.4,
+          "filter": {
+            "type": "bandpass",
+            "freqHz": 680,
+            "q": 0.9
+          },
+          "filterEnv": {
+            "startHz": 2200,
+            "endHz": 240,
+            "sec": 0.55
+          },
+          "decaySec": 0.5
+        },
+        {
+          "src": "osc-sine",
+          "freqHz": 44,
+          "gain01": 0.5,
+          "drive": 0.45,
+          "decaySec": 0.9
+        }
+      ],
+      "envelope": {
+        "attackSec": 0.015,
+        "holdSec": 0.18,
+        "releaseSec": 3.4
+      },
+      "pitchGlide": {
+        "fromRatio": 1.4,
+        "toRatio": 0.72,
+        "sec": 0.8
+      },
+      "randomise": {
+        "pitchCents": 140,
+        "gainDb": 2
+      }
+    },
+    {
+      "id": "ui-launch-swell",
+      "revision": 1,
+      "sample": true,
+      "bus": "ui",
+      "layers": [
+        {
+          "src": "osc-sine",
+          "freqHz": 523.25,
+          "gain01": 0.22,
+          "fm": {
+            "ratio": 2,
+            "indexHz": 110,
+            "decaySec": 0.22
+          }
+        },
+        {
+          "src": "osc-sine",
+          "freqHz": 783.99,
+          "gain01": 0.18,
+          "fm": {
+            "ratio": 2,
+            "indexHz": 95,
+            "decaySec": 0.26
+          }
+        },
+        {
+          "src": "noise-pink",
+          "gain01": 0.14,
+          "filter": {
+            "type": "bandpass",
+            "freqHz": 1600,
+            "q": 1.1
+          },
+          "filterEnv": {
+            "startHz": 650,
+            "endHz": 3200,
+            "sec": 0.28
+          },
+          "decaySec": 0.35
+        }
+      ],
+      "envelope": {
+        "attackSec": 0.02,
+        "holdSec": 0.08,
+        "releaseSec": 0.95
+      }
     }
   ]
 }
