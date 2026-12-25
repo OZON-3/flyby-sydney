@@ -10,7 +10,10 @@ This repository holds only the built game. The events are invented samples at re
 **Test build.** The game now draws the city with its new renderer. Some things are not finished yet; the game lists
 them the first time it opens. To play on the usual renderer, add `?renderer=cpu` to the address.
 
-**New in this build (24 Dec 2026):** Hybrid real-recording (CC0 1.0) + upgraded WebAudio DSP sound overhaul: stereo
+**New in this build (25 Dec 2026):** On iPhones the game no longer fills the browser's memory until Safari closes the
+page in the middle of play. Streets also come in a little sooner after a landing. Nothing else has changed.
+
+**Earlier (24 Dec 2026):** Hybrid real-recording (CC0 1.0) + upgraded WebAudio DSP sound overhaul: stereo
 architectural Convolver reverb (tunnels, bridge decks, CBD canyons, harbour walls) with warm bus mastering; deeper
 sub-bass jet afterburner with crisp turbo popping and real CC0 afterburner texture; aggressive cross-plane V8 muscle
 car engine and exhaust rumble; intensity-crossfaded stereo rain, wind gusts, and speed-of-sound lightning-synced
