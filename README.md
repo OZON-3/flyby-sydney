@@ -10,7 +10,11 @@ This repository holds only the built game. The events are invented samples at re
 **Test build.** The game now draws the city with its new renderer. Some things are not finished yet; the game lists
 them the first time it opens. To play on the usual renderer, add `?renderer=cpu` to the address.
 
-**New in this build (25 Dec 2026):** On iPhones the game no longer fills the browser's memory until Safari closes the
+**New in this build (26 Dec 2026):** Live-only anonymous interaction telemetry wired to an isolated Sydney/Oceania
+backend (automatically disabled on local dev, QA/debug params, bots, and opted-out devices) with updated Privacy Policy
+and a Settings opt-out toggle ("Usage data -> Share anonymous usage").
+
+**Earlier (25 Dec 2026):** On iPhones the game no longer fills the browser's memory until Safari closes the
 page in the middle of play. Streets also come in a little sooner after a landing. Nothing else has changed.
 
 **Earlier (24 Dec 2026):** Hybrid real-recording (CC0 1.0) + upgraded WebAudio DSP sound overhaul: stereo
@@ -37,7 +41,8 @@ new street props, vehicles, yachts and ferries, comfort controls, low-sun shadow
 All of Sydney 61 × 62 km Metro preview (`?metro=1`) plus full Classic renderer polish (`?renderer=cpu`).
 
 **Tell us how it felt.** Open the ? menu (or the known-issues panel) and tap "Copy report": it copies a short note
-about your session for you to paste into a message. The game sends nothing by itself.
+about your session for you to paste into a message. On the live site, the game also sends anonymous, aggregated
+interaction counts (no personal data, IP addresses, or cookies) which can be turned off at any time in Settings.
 
 Map data © OpenStreetMap contributors (ODbL), through OpenFreeMap vector tiles (OpenMapTiles schema) and
 the Overpass API; buildings also from Overture Maps Foundation and Microsoft's Global ML Building Footprints (ODbL);
