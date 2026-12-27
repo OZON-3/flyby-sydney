@@ -1,7 +1,7 @@
 {
   "format": "flyby-sydney/ambience-manifest",
-  "bundleRevision": 189,
-  "generatedAt": "2026-12-27T20:00:04+11:00",
+  "bundleRevision": 190,
+  "generatedAt": "2026-12-27T20:30:04+11:00",
   "source": "radar-scout/publisher-v1",
   "sample": false,
   "feeds": [
@@ -9,7 +9,7 @@
       "feed": "areas",
       "file": "areas.json",
       "schemaVersion": 1,
-      "sha256": "d052eacd5e60e94c7ca376723f503a328ca2ba254c3138837538e0c5fe906757",
+      "sha256": "d5dcf2a81bd790155479f94aedbbdc08a4a294bba3cc6d7d2769b567ef11bffd",
       "bytes": 4707,
       "records": 14
     },
@@ -17,7 +17,7 @@
       "feed": "patches",
       "file": "patches.json",
       "schemaVersion": 1,
-      "sha256": "aa51f793a8246eccc401e0713fb4c57702d23bfadc1f9f408f9a2b9b4fff5831",
+      "sha256": "a854eb6fe60994a9476fcba6ff997c347d8b8a40f8db0d4245cc35f64eb44500",
       "bytes": 22794,
       "records": 66
     },
@@ -25,7 +25,7 @@
       "feed": "player-sound",
       "file": "player-sound.json",
       "schemaVersion": 1,
-      "sha256": "70e24f38efc8883202297e6eaaae8f282ee9ca54b3cec3b2480cecca1fd60249",
+      "sha256": "c1b6f0c1dc0ce88d03839d4ec1ce2836888ed03ede64d24eacceef449f61161a",
       "bytes": 619,
       "records": 3
     },
@@ -33,7 +33,7 @@
       "feed": "surfaces",
       "file": "surfaces.json",
       "schemaVersion": 1,
-      "sha256": "27139771df94482d09f93e6d14a75f936649622dc7bb488838b3bb98da879d7d",
+      "sha256": "c525a2f7e964e686c158c589deba552b1ac0854e0cc51660df48722328d7b1e3",
       "bytes": 2692,
       "records": 14
     },
@@ -41,7 +41,7 @@
       "feed": "soundscapes",
       "file": "soundscapes.json",
       "schemaVersion": 1,
-      "sha256": "3b6c57d85b0380fee0d684fa799982bb6d186a2e8ace74fcf1c6a097979dac88",
+      "sha256": "efb914c625b9cdecc3f56231f66eb6778ff84bfc0061b3519b904a29a3b37f69",
       "bytes": 7538,
       "records": 16
     },
@@ -49,7 +49,7 @@
       "feed": "emitters",
       "file": "emitters.json",
       "schemaVersion": 1,
-      "sha256": "9a8eba98375b138693b8c3a59d2ea1f7312a03d9105e40adc3a379c148e7f021",
+      "sha256": "ac0acbaa43bba809e2569e143f9223f583c46624c3951dade15b7ed742896375",
       "bytes": 954,
       "records": 3
     },
@@ -57,7 +57,7 @@
       "feed": "pacing",
       "file": "pacing.json",
       "schemaVersion": 1,
-      "sha256": "2aa0186f28a39ea7a1a4fde6b417d880396ae9b9902812b33b9b1557e10188f4",
+      "sha256": "09badbc839f7e2b7113cf3f57439ad0e80f793ea7e10b18010e08ca5be5ed292",
       "bytes": 528,
       "records": 2
     },
@@ -65,7 +65,7 @@
       "feed": "acoustics",
       "file": "acoustics.json",
       "schemaVersion": 1,
-      "sha256": "8936b16cff0d9f323ee80faefe023abe9ea664fa739600602d627c60735f9263",
+      "sha256": "877f27da0e5156eb28581edb872d29f50ec3848abfc4490765700eaed36e6b2a",
       "bytes": 1384,
       "records": 6
     },
@@ -73,7 +73,7 @@
       "feed": "haptics",
       "file": "haptics.json",
       "schemaVersion": 1,
-      "sha256": "e46b68b4333981498d8768f94727f638b52367068968bcc5bb7502375c0a37e3",
+      "sha256": "a02b56210a32f3999ec886808ddf3559cbaffb82fa94cebf59c53374d583cd1d",
       "bytes": 4122,
       "records": 19
     },
@@ -81,7 +81,7 @@
       "feed": "moods",
       "file": "moods.json",
       "schemaVersion": 1,
-      "sha256": "a47469c57479bc8b44bbff20a84e4ed5755d6024071283e131e2f532c9cb43fd",
+      "sha256": "50ec3ddfec95b9e22dd3dd1da051c6346f0822a233d231e148721678492dd172",
       "bytes": 911,
       "records": 5
     },
@@ -89,7 +89,7 @@
       "feed": "windows",
       "file": "windows.json",
       "schemaVersion": 1,
-      "sha256": "b435cab1bddb4c9743151e057ab81b574933caf055a02190d844d3c69e2f6132",
+      "sha256": "df6b04e3c6a9268534ce30895c0148f04286109707693ed7d1799b4236770f0b",
       "bytes": 1287,
       "records": 5
     },
@@ -97,15 +97,15 @@
       "feed": "weather",
       "file": "weather.json",
       "schemaVersion": 1,
-      "sha256": "846fe68f3fb862661757af8e728cdf098bdd4d14e5b76de467e0a168398a0519",
-      "bytes": 20029,
+      "sha256": "b5e1d1598cdc223c7510084079ad907416cba84c5414b7762e84d75231c15bba",
+      "bytes": 20033,
       "records": 54
     },
     {
       "feed": "water",
       "file": "water.json",
       "schemaVersion": 1,
-      "sha256": "aa7b536c92880dc44dd267721089443f938339dd572f246d7ebe53740383652c",
+      "sha256": "442f935e5fc416e8f0bb99fd41e26153cebd0caa9c35d546ec9ff1eb7c5c54d7",
       "bytes": 8711,
       "records": 32
     },
@@ -113,7 +113,7 @@
       "feed": "wildlife",
       "file": "wildlife.json",
       "schemaVersion": 1,
-      "sha256": "eeeeda28ce7b5aafd937e1ec0b5e7eb7823130d12029f494a0b422ce5f6e37d5",
+      "sha256": "fafa44e819ec9f040c65900aaace8d4011c389f580fd7e93fc310e21bd4e581b",
       "bytes": 7986,
       "records": 22
     },
@@ -121,7 +121,7 @@
       "feed": "species",
       "file": "species.json",
       "schemaVersion": 1,
-      "sha256": "c370cf00a744b16f29363f5423c716aa3f182bdbc5fe3dcaea139de299405a52",
+      "sha256": "46e11805a951dc353594d9256e3550180a7f5ca7f1483dc4f3169bef27ab9b64",
       "bytes": 319,
       "records": 1
     },
@@ -129,23 +129,23 @@
       "feed": "atmospheres",
       "file": "atmospheres.json",
       "schemaVersion": 1,
-      "sha256": "71d1031aac72ba6bb0178a1f221d6965bc1b58bc512d0fe364cbe45ffd33ebce",
-      "bytes": 245737,
+      "sha256": "cae3287ad0526548763230175d8eaec6d5eff2b3e4e12df0be662a0fd72e59a3",
+      "bytes": 245714,
       "records": 473
     },
     {
       "feed": "events",
       "file": "events.json",
       "schemaVersion": 1,
-      "sha256": "a4b6bbefa8b6ec7aee42fcf070dcb6e55e38a1239cd0e53a49d993587fe9cc8f",
-      "bytes": 1046608,
+      "sha256": "9180de9fdf1ea8f43af7dadee1a5647f8defb82c686c737d062fb8809fddb2bf",
+      "bytes": 1046707,
       "records": 806
     },
     {
       "feed": "rides",
       "file": "rides.json",
       "schemaVersion": 1,
-      "sha256": "32c925887fee05867bb720dcfed99e2669b70a84e1cd0e3ac7db4f0c9203fb5b",
+      "sha256": "28dd7441ea37230c2c334740382909cf2d2debc3e06b125b5a5903ed4e33e6fb",
       "bytes": 3370,
       "records": 16
     },
@@ -153,7 +153,7 @@
       "feed": "discoveries",
       "file": "discoveries.json",
       "schemaVersion": 1,
-      "sha256": "5752b5f3839b4812499662286cdf9528c9d4983665ee3772fe0b77b3b5ccd3b5",
+      "sha256": "77dceba33fd864504c49e014aaeaad32bff780d053fcb4cd4fffca12013094ba",
       "bytes": 222255,
       "records": 500
     },
@@ -161,7 +161,7 @@
       "feed": "flight",
       "file": "flight.json",
       "schemaVersion": 1,
-      "sha256": "7dc2ce74e1a11c162ff522f9fde2c591f42e0d775633035342f8465ff25492d0",
+      "sha256": "ecb0d00384c07272c21963a90473471279ec50faf849fe5e6a4ebc2d53a72219",
       "bytes": 1166,
       "records": 6
     },
@@ -169,7 +169,7 @@
       "feed": "ui",
       "file": "ui.json",
       "schemaVersion": 1,
-      "sha256": "b3b6ab01b48bf080828fcbcedeee6434448f5d81ae767a10231763e627a1161a",
+      "sha256": "09f40226c9e352747f97629af540324cfad2885199928dc7515e840c354716a8",
       "bytes": 2613,
       "records": 15
     }
