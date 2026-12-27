@@ -10,7 +10,13 @@ This repository holds only the built game. The events are invented samples at re
 **Test build.** The game now draws the city with its new renderer. Some things are not finished yet; the game lists
 them the first time it opens. To play on the usual renderer, add `?renderer=cpu` to the address.
 
-**New in this build (26 Dec 2026):** Live-only anonymous interaction telemetry wired to an isolated Sydney/Oceania
+**New in this build (27 Dec 2026):** Natural-language vibe & Sydney suburb search (e.g. "chill in bondi",
+"food in bondi", "romantic date in surry hills", "free things to do near circular quay", plus inline time hints like
+"tonight" and "weekend") with 45 Greater Sydney geo-radius anchors and automatic Radar Scope re-centring; multi-page
+feed pagination across both Sydney Radar and Live Feed; streamlined 2-indicator launch loading (Kangaroo fill + Fly
+Sydney progress) with Harbour Air-Traffic Clearance status badge.
+
+**Earlier (26 Dec 2026):** Live-only anonymous interaction telemetry wired to an isolated Sydney/Oceania
 backend (automatically disabled on local dev, QA/debug params, bots, and opted-out devices) with updated Privacy Policy
 and a Settings opt-out toggle ("Usage data -> Share anonymous usage").
 
