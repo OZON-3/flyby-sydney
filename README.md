@@ -10,7 +10,11 @@ This repository holds only the built game. The events are invented samples at re
 **Test build.** The game now draws the city with its new renderer. Some things are not finished yet; the game lists
 them the first time it opens. To play on the usual renderer, add `?renderer=cpu` to the address.
 
-**New in this build (27 Dec 2026):** Background flight now pauses cleanly while the Sydney Radar Launch Portal
+**New in this build (28 Dec 2026):** Fixed Sydney Radar teal sweep stutter/breakage after opening an event card and
+clicking Back to Radar (removed `display: none` teardown of live composited sweep animations, added clean portrait
+occlusion suspend/resume, preserved fresh post-idle discovery sweep timing, and instant target reticle repaint).
+
+**Earlier (27 Dec 2026):** Background flight now pauses cleanly while the Sydney Radar Launch Portal
 is open so the jet never drifts away before takeoff, and clicking Fly Sydney (or closing the portal) spawns at a
 deterministic starting point over My Location, the active suburb filter, or your searched suburb (with header label
 sync); natural-language vibe & Sydney suburb search (e.g. "chill in bondi", "food in bondi", "romantic date in surry
