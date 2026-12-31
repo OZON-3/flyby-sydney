@@ -6,13 +6,60 @@
     <!-- UI_CONFIG.theme.loadingBg, for before the script runs; src/ui/page-colour.test.ts keeps it in step. -->
     <meta name="theme-color" content="#0b1020" />
     <title>Flyby Sydney</title>
-    <script type="module" crossorigin src="./assets/index-CR-F2ahJ.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-B4EgRyBm.css">
+    <script>
+      // The game's own script or its style lost on the way (nothing of the game runs then): the page is asked for again once
+      // the server answers, at most three times in a visit. And when the program has not come after QUIET_MS (30 Dec 2026: lines
+      // that fall silent neither fail nor go on, and the first picture stood with empty boxes for good): a word, and the button.
+      // The loading goes on under them; the program takes them away when it comes (main.ts boot).
+      (function () {
+        var QUIET_MS = 15000, ANSWER_MS = 8000, GONE = 'Part of the game did not arrive.', LONG = 'Still loading. The connection is slow, or gone.', NONE = 'Still no connection.', page = document.documentElement;
+        addEventListener('error', function (e) {
+          var t = e.target, key = 'flyby:again', n;
+          if (!t || !(t.tagName === 'SCRIPT' || (t.tagName === 'LINK' && t.rel === 'stylesheet'))) return;
+          try { n = +sessionStorage.getItem(key) || 0; if (n >= 3) return tell(GONE); sessionStorage.setItem(key, n + 1); } catch (_) { return tell(GONE); }
+          (function ask() {
+            fetch(location.href, { method: 'HEAD', cache: 'no-store' }).then(function (r) { if (r.ok) location.reload(); else setTimeout(ask, 2000); }, function () { setTimeout(ask, 2000); });
+          })();
+        }, true);
+        setTimeout(function () {
+          if (page.dataset.program) return;
+          // (Nothing is painted while a style sheet in the head is on its way: it goes on loading from the body.)
+          document.querySelectorAll('head link[rel=stylesheet]').forEach(function (l) { if (!l.sheet) document.body.appendChild(l); });
+          tell(LONG);
+        }, QUIET_MS);
+        // (And then it is the player's to ask.)
+        function tell(word) {
+          if (document.getElementById('first-word')) return;
+          var box = document.createElement('div'), p = document.createElement('div'), b = document.createElement('button');
+          box.id = 'first-word';
+          box.setAttribute('role', 'alert');
+          box.style.cssText = 'position:fixed;z-index:2147483647;left:50%;top:50%;translate:-50% -50%;width:max-content;max-width:min(340px,80vw);display:grid;gap:14px;justify-items:center;padding:18px 22px;border-radius:18px;background:rgb(11,16,32);color:rgb(245,239,224);font:600 16px/1.35 sans-serif;text-align:center';
+          p.textContent = word;
+          b.textContent = 'Tap to try again';
+          b.style.cssText = 'padding:14px 28px;min-height:44px;border:0;border-radius:14px;background:rgb(255,184,92);color:rgb(11,16,32);font:700 20px sans-serif';
+          // (The page asked for again without a network is the browser's own, and the game is gone: the server is asked first.)
+          b.onclick = function () {
+            // (No answer in time is no proof that there is no connection: on a slow line it stands behind the files on their way.)
+            var c = new AbortController(), late = false, t = setTimeout(function () { late = true; c.abort(); }, ANSWER_MS);
+            var no = function (say) { clearTimeout(t); b.disabled = false; p.textContent = say; };
+            b.disabled = true;
+            p.textContent = 'Trying again\u2026';
+            fetch(location.href, { method: 'HEAD', cache: 'no-store', signal: c.signal }).then(function (r) { if (r.ok) location.reload(); else no(GONE); }, function () { no(late ? LONG : NONE); });
+          };
+          box.append(p, b);
+          (document.body || page).appendChild(box);
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-C_8hwMIN.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-KyCDCyDe.css">
   </head>
   <body>
     <div id="app">
       <canvas id="view" aria-label="Map of Sydney seen from the air"></canvas>
       <div id="ui"></div>
     </div>
+    <!-- The start page's boxes until the program puts the page itself there (src/ui/radar-portal/harbour.css .fs-rp-first). -->
+    <div id="first-page" class="fs-rp-root fs-rp-first" aria-hidden="true"><div class="fs-rp-shell fs-rp-listed"><div class="fs-rp-scope-col"><div class="fs-rp-header"><div class="fs-rp-logotype"></div></div><div class="fs-rp-console"><div class="fs-rp-brand"><div class="fs-rp-title-row"><div class="fs-rp-title">&nbsp;</div><div class="fs-rp-origin-pill">&nbsp;</div></div><div class="fs-rp-koala-emblem"></div></div><div class="fs-rp-scope-box"></div></div><div class="fs-rp-rail"></div></div><div class="fs-rp-shelf-col"></div><div class="fs-rp-cta-col"><div class="fs-rp-roo-stage"></div><div class="fs-rp-prewarm-wrap"></div><div class="fs-rp-launch-cta"></div></div></div></div>
   </body>
 </html>

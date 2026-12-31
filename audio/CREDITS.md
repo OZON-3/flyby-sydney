@@ -1,6 +1,6 @@
 # Recorded sounds: credits and licences
 
-Flyby Sydney's footsteps (`steps/`) are made from these recordings. All three sources are released under
+Flyby Sydney's footsteps (`foley/`, and `steps/`, which plays where `foley/` cannot) are made from these recordings. Every one is released under
 **Creative Commons CC0 1.0** (public domain dedication, https://creativecommons.org/publicdomain/zero/1.0/).
 Credit is not required. We give it anyway.
 
@@ -13,6 +13,15 @@ Credit is not required. We give it anyway.
 | `steps/carpet.*` | Impact Sounds 1.0: `footstep_carpet_000`, `001`, `003` (the pack's `002` and `004` repeat `001` and `003`). https://kenney.nl/assets/impact-sounds | Kenney (www.kenney.nl) | CC0 1.0 |
 | `steps/grains.*` | Water Splash and sand footsteps: `sand_footsteps_0.mp3` (8 of its 13 steps). https://opengameart.org/content/water-splash-and-sand-footsteps | Peludo | CC0 1.0 |
 | `steps/wet.*` | Water Splash and sand footsteps: `splash1_0.wav`, `splash2_0.wav` (the first 90 ms of five hits). https://opengameart.org/content/water-splash-and-sand-footsteps | Peludo | CC0 1.0 |
+| `foley/hard.*` (walk: heel, forefoot, push; run; scuffs; one of three landings) | `footstep_concrete_walking_running_scuff_clean_concrete_dry_hard-001.wav`, from Freesound's high-quality preview. https://freesound.org/s/476697/ | EricsSoundschmiede | CC0 1.0 |
+| `foley/hard.*` (two of three landings) | `Footsteps_Mountain_Boots_Rock_Sequence_Mono.wav`, from Freesound's high-quality preview. https://freesound.org/s/558812/ | Nox_Sound | CC0 1.0 |
+| `foley/grass.*` | `Footsteps_Mountain_Boots_Grass_Mono.wav`, from Freesound's high-quality preview. https://freesound.org/s/556042/ | Nox_Sound | CC0 1.0 |
+| `foley/sand.*` | `Footsteps_Mountain_Boots_Wet_Sand_Sequence_Mono.wav`, from Freesound's high-quality preview. https://freesound.org/s/564893/ | Nox_Sound | CC0 1.0 |
+| `foley/deck.*` (walk: heel, forefoot) | `Footsteps - Wood Deck, Sneakers.WAV`, from Freesound's high-quality preview. https://freesound.org/s/399309/ | PMarcy | CC0 1.0 |
+| `foley/deck.*` (run) | `Footsteps Running On Wooden Floor Fast Pace.wav`, from Freesound's high-quality preview. https://freesound.org/s/565713/ | ralph.whitehead | CC0 1.0 |
+| `foley/cloth.*` | `Foley_Cloth_Movement_Jacket_96khz.wav`, from Freesound's high-quality preview. https://freesound.org/s/555307/ | Nox_Sound | CC0 1.0 |
+| `foley/breath.*` | Breathless Man, sound no. 1103, from the WAV original. https://bigsoundbank.com/breathless-man-s1103.html | Joseph Sardin (BigSoundBank) | CC0 1.0 |
+| `foley/wet.*` | The water under a step on wet ground: resynthesised from Water Splash and sand footsteps: `splash1_0.wav`, `splash2_0.wav` (above), with our own synthesis | Peludo | CC0 1.0 |
 | `ui/found-chime.*` | Wind Chimes (Freesound pack 22415): `wind chimes - single 04.wav` (https://freesound.org/people/Anthousai/sounds/398496/) and `wind chimes - single 03.wav` (https://freesound.org/people/Anthousai/sounds/398492/), from Freesound's high-quality previews. | Anthousai | CC0 1.0 |
 
 Peludo's page asks games that use the sounds to reference the author's itch.io page. That page is not linked
@@ -29,6 +38,14 @@ Each `steps/` file holds one bank: the takes back to back, separated by silence.
 trimmed to the onset, faded and loudness-matched. Each bank is published as Ogg Opus (`.ogg`) and as AAC in MP4
 (`.m4a`). The game uses the format the browser plays. The originals, the licence texts and the conversion script
 are in `flyby-sydney-lab/audio-sources/` (not published), with the full CC0 1.0 legal code.
+
+The walker's steps, clothes and breath are single events cut from these recordings: high-passed, trimmed to the onset, faded and
+matched in loudness, the takes of a part within about 1.6 dB of each other; the highest peaks of some concrete takes are held down by
+up to 2.2 dB. The steady noise was lowered in four of them (concrete, grass, wooden floor, breath). Two were drawn in tone: the boots
+on rock towards the concrete's shoes, the wooden floor towards the outdoor deck. Grass, sand and the scuffs on concrete are low-passed
+(3.5, 4.5 and 6.5 kHz), and the lowest notes of concrete, grass and sand are taken down. Freesound's WAV originals need a sign-in, so
+those seven are made from the pages' high-quality previews. Every page gives CC0 1.0; credit is not required, we give it anyway.
+These eight recordings and the script that cuts them are kept with the job's work files, not in the folder named above.
 
 The "found it" chime (`ui/found-chime.*`, the first time you reach a place) is two tubes of Anthousai's wind
 chimes, each a single hit recorded with a Tascam DR-40: the low tube (486 Hz) and the tube a major third above it

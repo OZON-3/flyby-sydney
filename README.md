@@ -10,7 +10,14 @@ This repository holds only the built game. The events are invented samples at re
 **Test build.** The game now draws the city with its new renderer. Some things are not finished yet; the game lists
 them the first time it opens. To play on the usual renderer, add `?renderer=cpu` to the address.
 
-**New in this build (28 Dec 2026):** Fixed Sydney Radar teal sweep stutter/breakage after opening an event card and
+**New in this build (31 Dec 2026):** the new look. The whole city is lit, shaded and coloured anew, with real shade
+that moves with the hour, wet streets that mirror the lights, and shop fronts, doors and signs on the houses. Evenings
+follow the real season, and the night is brighter. Traffic keeps its lanes and stops at the lights, people walk in groups,
+and landing, getting out, the called car and the called jet have their own camera. The car swims, leaves a wake and shows
+the way out of the water. Houses on slopes stand on the ground, narrow streets have no parked cars, and lamps, trunks and
+benches are solid. New recorded steps; the sound starts with the first touch.
+
+**Earlier (28 Dec 2026):** Fixed Sydney Radar teal sweep stutter/breakage after opening an event card and
 clicking Back to Radar (removed `display: none` teardown of live composited sweep animations, added clean portrait
 occlusion suspend/resume, preserved fresh post-idle discovery sweep timing, and instant target reticle repaint).
 
