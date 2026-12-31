@@ -10,7 +10,10 @@ This repository holds only the built game. The events are invented samples at re
 **Test build.** The game now draws the city with its new renderer. Some things are not finished yet; the game lists
 them the first time it opens. To play on the usual renderer, add `?renderer=cpu` to the address.
 
-**New in this build (31 Dec 2026):** the new look. The whole city is lit, shaded and coloured anew, with real shade
+**New in this build (1 Jan 2027):** a faster first start when nobody has opened the page for a while, and the start page
+works where web fonts are blocked or slow. The game itself looks and plays as before.
+
+**Earlier (31 Dec 2026):** the new look. The whole city is lit, shaded and coloured anew, with real shade
 that moves with the hour, wet streets that mirror the lights, and shop fronts, doors and signs on the houses. Evenings
 follow the real season, and the night is brighter. Traffic keeps its lanes and stops at the lights, people walk in groups,
 and landing, getting out, the called car and the called jet have their own camera. The car swims, leaves a wake and shows
