@@ -10,7 +10,11 @@ This repository holds only the built game. The events are invented samples at re
 **Test build.** The game now draws the city with its new renderer. Some things are not finished yet; the game lists
 them the first time it opens. To play on the usual renderer, add `?renderer=cpu` to the address.
 
-**New in this build (1 Jan 2027):** a faster first start when nobody has opened the page for a while, and the start page
+**New in this build (2 Jan 2027):** Street Race (four Sydney courses: Harbour Road, City Streets, Bondi Run, Broadway)
+and Jet Race (two courses: Harbour Run, Ocean Cliffs), fitted to the new look with motion blur, dedicated race audio,
+and 247 pre-recorded shader programs (plus the event cards and off-map Greater Sydney discovery updates from 1 Jan).
+
+**Earlier (1 Jan 2027):** a faster first start when nobody has opened the page for a while, and the start page
 works where web fonts are blocked or slow. The game itself looks and plays as before.
 
 **Earlier (31 Dec 2026):** the new look. The whole city is lit, shaded and coloured anew, with real shade

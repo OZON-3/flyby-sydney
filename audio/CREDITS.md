@@ -135,3 +135,28 @@ Loops are high-passed, equal-power crossfaded into seamless cycles, DC-removed, 
 −24 LUFS; one-shot sprite takes are onset-aligned (2 ms pre-roll), raised-cosine faded, and normalised to −24 LUFS
 (loudest 100 ms, −1.5 dBFS peak ceiling). All banks ship as dual-format Ogg Opus (`.ogg`) + AAC-LC in MP4 (`.m4a`)
 and load lazily only after the first audio unlock gesture.
+
+## The races (`race/`)
+
+**Made by AI, not recorded.** The races' knocks, tyres, nitro, passing cars and jets, spray and music (`race/`) were made
+from written descriptions on 29 Dec 2026 with the owner's Higgsfield account. They are not to be passed off as recordings
+or as made by a person (terms of use, 16 Dec 2026, section 5.2). The terms lay no claim to what is made and do not
+restrict its commercial use (sections 4.2 and 4.4).
+
+| Files | Model | Description given |
+|---|---|---|
+| `race/crash.m4a`, `race/crash1.m4a`, `race/crash2.m4a` | Seed Audio 1.0 | one car crash into a concrete barrier: metal, glass, debris (its first blow, its second, and one laid together from its last with a knock and a scrape from below) |
+| `race/bump0.m4a`, `race/bump1.m4a` | Seed Audio 1.0 | two cars bump doors, dull metal thud (two of its knocks) |
+| `race/bump2.m4a`, `race/bump3.m4a`, `race/bump4.m4a`, `race/bump5.m4a` | Seed Audio 1.0 | the same knocks laid together with pieces of the car crash, the scrape and the plane wreck above and below, each toned differently |
+| `race/scrape.m4a` | Seed Audio 1.0 | car scraping along steel rail, steady (a loop) |
+| `race/skid.m4a` | Seed Audio 1.0 | car tyres screeching, long steady drift (a loop) |
+| `race/nitro.m4a`, `race/nitro1.m4a`, `race/nitro2.m4a` | Seed Audio 1.0 | nitro boost, gas burst, flame whoosh (the third, for the strongest, with a passing car under it) |
+| `race/passby.m4a`, `race/passby1.m4a` | Seed Audio 1.0 | race car zooms past, very close, fast |
+| `race/jetby.m4a`, `race/jetby1.m4a` | Seed Audio 1.0 | fighter jet flyby, low and very fast |
+| `race/burner.m4a`, `race/burner1.m4a`, `race/burner2.m4a`, `race/burner3.m4a`, `race/blaze.m4a` | Seed Audio 1.0 | jet afterburner ignites, thump, roar (the last, for the strongest, with the plane wreck's boom and a flyby laid under it) |
+| `race/wreck.m4a`, `race/wreck1.m4a` | Seed Audio 1.0 | plane wreck, deep boom, metal tears |
+| `race/spray.m4a`, `race/spray1.m4a` | Seed Audio 1.0 | fast hull slaps water, hissing spray |
+| `race/music.m4a` | Sonilo Music | instrumental arcade racing music, 128 beats a minute (23 bars of it in three parts: a groove, the loud part it leads into, and a quiet one that builds up to the loud one) |
+
+They are high-passed, trimmed, faded, given more of the middle notes a phone's speaker plays, evened out and encoded as AAC in MP4 by `flyby-sydney-lab/games/tools/sounds.mjs`.
+Engines, wind, road and the notes in the races are synthesised.

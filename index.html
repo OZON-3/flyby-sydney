@@ -19,6 +19,8 @@
           // (The game's own files only: it runs without the web fonts of another site. Where a blocker or a network refused their
           // style sheet, the page was loaded again for ever, 251 times in 15 s.)
           if (new URL(t.src || t.href, location.href).origin !== location.origin) return;
+          // (The races' own style sheet, asked for at the first tap on Race while the game runs: its button asks again, src/game/pvp/games/session.ts.)
+          if (/\/parts-[^/]*\.css/.test(t.href || '')) return;
           try { n = +sessionStorage.getItem(key) || 0; if (n >= 3) return tell(GONE); sessionStorage.setItem(key, n + 1); } catch (_) { return tell(GONE); }
           (function ask() {
             fetch(location.href, { method: 'HEAD', cache: 'no-store' }).then(function (r) { if (r.ok) location.reload(); else setTimeout(ask, 2000); }, function () { setTimeout(ask, 2000); });
@@ -54,8 +56,8 @@
         }
       })();
     </script>
-    <script type="module" crossorigin src="./assets/index-rSJl9EeK.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D1bMwU1o.css">
+    <script type="module" crossorigin src="./assets/index-CnuLxfO6.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BE6SGPcD.css">
   </head>
   <body>
     <div id="app">
